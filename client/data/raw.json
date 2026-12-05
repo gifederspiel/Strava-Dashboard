@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:05:19.603Z",
+  "generatedAt": "2026-12-05T05:05:08.574Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "comment": "Maintaining",
-      "short": 92,
+      "short": 90,
       "long": 95,
-      "ratio": 0.96
+      "ratio": 0.94
+    },
+    {
+      "date": "2026-12-04",
+      "comment": "Optimized",
+      "short": 105,
+      "long": 98,
+      "ratio": 1.07
     },
     {
       "date": "2026-12-03",
@@ -221,16 +228,20 @@
       "short": 75,
       "long": 95,
       "ratio": 0.78
-    },
-    {
-      "date": "2026-11-04",
-      "comment": "Performance",
-      "short": 70,
-      "long": 94,
-      "ratio": 0.74
     }
   ],
   "activities": [
+    {
+      "labelId": "482219187064832303",
+      "sportType": 100,
+      "name": "Lucerne Run",
+      "startTimestamp": 1796403491,
+      "endTimestamp": 1796406438,
+      "distanceKm": 8.5,
+      "paceSecPerKm": 338,
+      "avgHr": 151,
+      "calories": 606
+    },
     {
       "labelId": "482163002987020489",
       "sportType": 100,
@@ -531,7 +542,7 @@
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (course)",
+      "name": "Long run 10 easy + 10 race effort (cour se)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
@@ -1299,22 +1310,13 @@
       "calories": 496
     },
     {
-      "labelId": "479436447686885377",
-      "sportType": 100,
-      "name": "Strides",
-      "startTimestamp": 1786030413,
-      "endTimestamp": 1786033406,
-      "distanceKm": 8.22,
-      "paceSecPerKm": 344,
-      "avgHr": 151,
-      "calories": 613
-    },
-    {
       "labelId": "481801535313969252",
       "sportType": 402,
       "name": "Core",
       "startTimestamp": 1794849481,
       "endTimestamp": 1794850548,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 79,
       "calories": 100
     },
@@ -1324,6 +1326,8 @@
       "name": "Core",
       "startTimestamp": 1794503372,
       "endTimestamp": 1794504383,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 97,
       "calories": 107
     },
@@ -1333,6 +1337,8 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1794501299,
       "endTimestamp": 1794503255,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 90,
       "calories": 102
     },
@@ -1342,6 +1348,8 @@
       "name": "Calf Prehab",
       "startTimestamp": 1794325893,
       "endTimestamp": 1794326795,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 80,
       "calories": 69
     },
@@ -1351,6 +1359,8 @@
       "name": "Legday v2",
       "startTimestamp": 1794324402,
       "endTimestamp": 1794325662,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 96,
       "calories": 60
     },
@@ -1360,6 +1370,8 @@
       "name": "Core",
       "startTimestamp": 1794243279,
       "endTimestamp": 1794244319,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 88,
       "calories": 110
     },
@@ -1369,6 +1381,8 @@
       "name": "Strength",
       "startTimestamp": 1789659529,
       "endTimestamp": 1789661174,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 81,
       "calories": 187
     },
@@ -1378,6 +1392,8 @@
       "name": "Strength",
       "startTimestamp": 1788277848,
       "endTimestamp": 1788280411,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 95,
       "calories": 209
     },
@@ -1387,6 +1403,8 @@
       "name": "Legday v2",
       "startTimestamp": 1787634342,
       "endTimestamp": 1787635640,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 89,
       "calories": 108
     }
