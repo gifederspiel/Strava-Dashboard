@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:05:13.534Z",
+  "generatedAt": "2026-12-10T05:05:35.482Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-10",
+      "comment": "Optimized",
+      "short": 107,
+      "long": 101,
+      "ratio": 1.05
+    },
+    {
       "date": "2026-12-09",
       "comment": "Optimized",
-      "short": 104,
-      "long": 100,
-      "ratio": 1.04
+      "short": 125,
+      "long": 103,
+      "ratio": 1.21
     },
     {
       "date": "2026-12-08",
@@ -221,16 +228,42 @@
       "short": 99,
       "long": 98,
       "ratio": 1.01
-    },
-    {
-      "date": "2026-11-09",
-      "comment": "Maintaining",
-      "short": 88,
-      "long": 96,
-      "ratio": 0.91
     }
   ],
   "activities": [
+    {
+      "labelId": "482328963738272146",
+      "sportType": 100,
+      "name": "Risch-Rotkreuz Run",
+      "startTimestamp": 1796814494,
+      "endTimestamp": 1796815384,
+      "distanceKm": 1.84,
+      "paceSecPerKm": 349,
+      "avgHr": 141,
+      "calories": 121
+    },
+    {
+      "labelId": "482328494519386211",
+      "sportType": 103,
+      "name": "Threshold 6×800 m",
+      "startTimestamp": 1796812254,
+      "endTimestamp": 1796814051,
+      "distanceKm": 5.19,
+      "paceSecPerKm": 346,
+      "avgHr": 155,
+      "calories": 393
+    },
+    {
+      "labelId": "482328059117076586",
+      "sportType": 100,
+      "name": "Risch-Rotkreuz Run",
+      "startTimestamp": 1796811017,
+      "endTimestamp": 1796812177,
+      "distanceKm": 3,
+      "paceSecPerKm": 381,
+      "avgHr": 139,
+      "calories": 211
+    },
     {
       "labelId": "482305299542212712",
       "sportType": 100,
@@ -564,7 +597,7 @@
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (cour se)",
+      "name": "Long run 10 easy + 10 race effort (course)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
@@ -1264,28 +1297,6 @@
       "paceSecPerKm": 344,
       "avgHr": 152,
       "calories": 379
-    },
-    {
-      "labelId": "479540390458851634",
-      "sportType": 100,
-      "name": "Threshold intervals",
-      "startTimestamp": 1786423396,
-      "endTimestamp": 1786427121,
-      "distanceKm": 11.57,
-      "paceSecPerKm": 309,
-      "avgHr": 162,
-      "calories": 800
-    },
-    {
-      "labelId": "479539353490587753",
-      "sportType": 100,
-      "name": "Nottwil Run",
-      "startTimestamp": 1786422891,
-      "endTimestamp": 1786423288,
-      "distanceKm": 1.06,
-      "paceSecPerKm": 366,
-      "avgHr": 139,
-      "calories": 70
     },
     {
       "labelId": "482288344621941036",
