@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:05:35.482Z",
+  "generatedAt": "2026-12-11T05:05:02Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-11",
+      "comment": "Optimized",
+      "short": 103,
+      "long": 101,
+      "ratio": 1.01
+    },
+    {
       "date": "2026-12-10",
       "comment": "Optimized",
-      "short": 107,
-      "long": 101,
-      "ratio": 1.05
+      "short": 120,
+      "long": 103,
+      "ratio": 1.16
     },
     {
       "date": "2026-12-09",
@@ -94,7 +101,7 @@
       "comment": "Optimized",
       "short": 96,
       "long": 96,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-11-28",
@@ -171,7 +178,7 @@
       "comment": "Optimized",
       "short": 98,
       "long": 98,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-11-17",
@@ -221,13 +228,6 @@
       "short": 99,
       "long": 98,
       "ratio": 1.01
-    },
-    {
-      "date": "2026-11-10",
-      "comment": "Optimized",
-      "short": 99,
-      "long": 98,
-      "ratio": 1.01
     }
   ],
   "activities": [
@@ -245,7 +245,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6×800 m",
+      "name": "Threshold 6\u00d7800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -259,7 +259,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3,
+      "distanceKm": 3.0,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -410,7 +410,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -597,7 +597,7 @@
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (course)",
+      "name": "Long run 10 easy + 10 race effort (cour se)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
@@ -908,7 +908,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1,
+      "distanceKm": 1.0,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1227,7 +1227,7 @@
       "name": "Aerobic run",
       "startTimestamp": 1786942667,
       "endTimestamp": 1786945534,
-      "distanceKm": 8,
+      "distanceKm": 8.0,
       "paceSecPerKm": 358,
       "avgHr": 154,
       "calories": 636
@@ -1286,17 +1286,6 @@
       "paceSecPerKm": 347,
       "avgHr": 150,
       "calories": 272
-    },
-    {
-      "labelId": "479562868436533448",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1786509162,
-      "endTimestamp": 1786510887,
-      "distanceKm": 5.01,
-      "paceSecPerKm": 344,
-      "avgHr": 152,
-      "calories": 379
     },
     {
       "labelId": "482288344621941036",
