@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:05:14.099Z",
+  "generatedAt": "2026-12-13T05:04:59.136Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-13",
+      "comment": "Optimized",
+      "short": 114,
+      "long": 104,
+      "ratio": 1.09
+    },
+    {
       "date": "2026-12-12",
       "comment": "Optimized",
-      "short": 113,
-      "long": 103,
-      "ratio": 1.09
+      "short": 133,
+      "long": 106,
+      "ratio": 1.25
     },
     {
       "date": "2026-12-11",
@@ -221,13 +228,6 @@
       "short": 94,
       "long": 97,
       "ratio": 0.96
-    },
-    {
-      "date": "2026-11-12",
-      "comment": "Maintaining",
-      "short": 95,
-      "long": 97,
-      "ratio": 0.97
     }
   ],
   "activities": [
@@ -1253,17 +1253,6 @@
       "paceSecPerKm": 319,
       "avgHr": 165,
       "calories": 1039
-    },
-    {
-      "labelId": "479609117451780298",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1786680770,
-      "endTimestamp": 1786683168,
-      "distanceKm": 6.2,
-      "paceSecPerKm": 356,
-      "avgHr": 153,
-      "calories": 486
     },
     {
       "labelId": "482288344621941036",
