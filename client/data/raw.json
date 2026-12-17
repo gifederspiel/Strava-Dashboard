@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:05:07Z",
+  "generatedAt": "2026-12-17T05:11:02.572Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,70 +13,147 @@
   },
   "load": [
     {
-      "date": "2026-11-16",
+      "date": "2026-12-17",
       "comment": "Optimized",
       "short": 104,
-      "long": 99,
-      "ratio": 1.05
+      "long": 103,
+      "ratio": 1
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-16",
       "comment": "Optimized",
-      "short": 110,
-      "long": 100,
-      "ratio": 1.1
+      "short": 121,
+      "long": 106,
+      "ratio": 1.14
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-15",
       "comment": "Optimized",
-      "short": 98,
+      "short": 135,
+      "long": 107,
+      "ratio": 1.26
+    },
+    {
+      "date": "2026-12-14",
+      "comment": "Optimized",
+      "short": 106,
+      "long": 103,
+      "ratio": 1.02
+    },
+    {
+      "date": "2026-12-13",
+      "comment": "Optimized",
+      "short": 114,
+      "long": 104,
+      "ratio": 1.09
+    },
+    {
+      "date": "2026-12-12",
+      "comment": "Optimized",
+      "short": 133,
+      "long": 106,
+      "ratio": 1.25
+    },
+    {
+      "date": "2026-12-11",
+      "comment": "Optimized",
+      "short": 132,
+      "long": 105,
+      "ratio": 1.25
+    },
+    {
+      "date": "2026-12-10",
+      "comment": "Optimized",
+      "short": 120,
+      "long": 103,
+      "ratio": 1.16
+    },
+    {
+      "date": "2026-12-09",
+      "comment": "Optimized",
+      "short": 125,
+      "long": 103,
+      "ratio": 1.21
+    },
+    {
+      "date": "2026-12-08",
+      "comment": "Optimized",
+      "short": 121,
+      "long": 102,
+      "ratio": 1.18
+    },
+    {
+      "date": "2026-12-07",
+      "comment": "Optimized",
+      "short": 124,
+      "long": 102,
+      "ratio": 1.21
+    },
+    {
+      "date": "2026-12-06",
+      "comment": "Optimized",
+      "short": 135,
+      "long": 103,
+      "ratio": 1.31
+    },
+    {
+      "date": "2026-12-05",
+      "comment": "Optimized",
+      "short": 122,
+      "long": 101,
+      "ratio": 1.2
+    },
+    {
+      "date": "2026-12-04",
+      "comment": "Optimized",
+      "short": 104,
       "long": 98,
-      "ratio": 1.0
+      "ratio": 1.06
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-03",
+      "comment": "Optimized",
+      "short": 107,
+      "long": 98,
+      "ratio": 1.09
+    },
+    {
+      "date": "2026-12-02",
+      "comment": "Optimized",
+      "short": 107,
+      "long": 98,
+      "ratio": 1.09
+    },
+    {
+      "date": "2026-12-01",
+      "comment": "Optimized",
+      "short": 109,
+      "long": 98,
+      "ratio": 1.11
+    },
+    {
+      "date": "2026-11-30",
       "comment": "Maintaining",
-      "short": 84,
-      "long": 96,
-      "ratio": 0.87
-    },
-    {
-      "date": "2026-11-20",
-      "comment": "Performance",
-      "short": 72,
-      "long": 94,
-      "ratio": 0.76
-    },
-    {
-      "date": "2026-11-21",
-      "comment": "Maintaining",
-      "short": 95,
-      "long": 97,
-      "ratio": 0.97
-    },
-    {
-      "date": "2026-11-22",
-      "comment": "Maintaining",
-      "short": 81,
+      "short": 92,
       "long": 95,
-      "ratio": 0.85
+      "ratio": 0.96
     },
     {
-      "date": "2026-11-23",
-      "comment": "Performance",
-      "short": 70,
-      "long": 93,
-      "ratio": 0.75
+      "date": "2026-11-29",
+      "comment": "Optimized",
+      "short": 96,
+      "long": 96,
+      "ratio": 1
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-11-28",
       "comment": "Maintaining",
-      "short": 78,
+      "short": 80,
       "long": 93,
-      "ratio": 0.83
+      "ratio": 0.86
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-11-27",
       "comment": "Maintaining",
       "short": 94,
       "long": 96,
@@ -90,156 +167,70 @@
       "ratio": 0.96
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-25",
       "comment": "Maintaining",
       "short": 94,
       "long": 96,
       "ratio": 0.97
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-24",
       "comment": "Maintaining",
-      "short": 80,
+      "short": 78,
       "long": 93,
-      "ratio": 0.86
+      "ratio": 0.83
     },
     {
-      "date": "2026-11-29",
-      "comment": "Optimized",
-      "short": 96,
-      "long": 96,
-      "ratio": 1.0
+      "date": "2026-11-23",
+      "comment": "Performance",
+      "short": 70,
+      "long": 93,
+      "ratio": 0.75
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-11-22",
       "comment": "Maintaining",
-      "short": 92,
+      "short": 81,
       "long": 95,
-      "ratio": 0.96
+      "ratio": 0.85
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-21",
+      "comment": "Maintaining",
+      "short": 95,
+      "long": 97,
+      "ratio": 0.97
+    },
+    {
+      "date": "2026-11-20",
+      "comment": "Performance",
+      "short": 72,
+      "long": 94,
+      "ratio": 0.76
+    },
+    {
+      "date": "2026-11-19",
+      "comment": "Maintaining",
+      "short": 84,
+      "long": 96,
+      "ratio": 0.87
+    },
+    {
+      "date": "2026-11-18",
       "comment": "Optimized",
-      "short": 109,
+      "short": 98,
       "long": 98,
-      "ratio": 1.11
+      "ratio": 1
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-11-17",
       "comment": "Optimized",
-      "short": 107,
-      "long": 98,
-      "ratio": 1.09
-    },
-    {
-      "date": "2026-12-03",
-      "comment": "Optimized",
-      "short": 107,
-      "long": 98,
-      "ratio": 1.09
-    },
-    {
-      "date": "2026-12-04",
-      "comment": "Optimized",
-      "short": 104,
-      "long": 98,
-      "ratio": 1.06
-    },
-    {
-      "date": "2026-12-05",
-      "comment": "Optimized",
-      "short": 122,
-      "long": 101,
-      "ratio": 1.2
-    },
-    {
-      "date": "2026-12-06",
-      "comment": "Optimized",
-      "short": 135,
-      "long": 103,
-      "ratio": 1.31
-    },
-    {
-      "date": "2026-12-07",
-      "comment": "Optimized",
-      "short": 124,
-      "long": 102,
-      "ratio": 1.21
-    },
-    {
-      "date": "2026-12-08",
-      "comment": "Optimized",
-      "short": 121,
-      "long": 102,
-      "ratio": 1.18
-    },
-    {
-      "date": "2026-12-09",
-      "comment": "Optimized",
-      "short": 125,
-      "long": 103,
-      "ratio": 1.21
-    },
-    {
-      "date": "2026-12-10",
-      "comment": "Optimized",
-      "short": 120,
-      "long": 103,
-      "ratio": 1.16
-    },
-    {
-      "date": "2026-12-11",
-      "comment": "Optimized",
-      "short": 132,
-      "long": 105,
-      "ratio": 1.25
-    },
-    {
-      "date": "2026-12-12",
-      "comment": "Optimized",
-      "short": 133,
-      "long": 106,
-      "ratio": 1.25
-    },
-    {
-      "date": "2026-12-13",
-      "comment": "Optimized",
-      "short": 114,
-      "long": 104,
-      "ratio": 1.09
-    },
-    {
-      "date": "2026-12-14",
-      "comment": "Optimized",
-      "short": 106,
-      "long": 103,
-      "ratio": 1.02
-    },
-    {
-      "date": "2026-12-15",
-      "comment": "Optimized",
-      "short": 135,
-      "long": 107,
-      "ratio": 1.26
-    },
-    {
-      "date": "2026-12-16",
-      "comment": "Optimized",
-      "short": 115,
-      "long": 105,
-      "ratio": 1.09
+      "short": 110,
+      "long": 100,
+      "ratio": 1.1
     }
   ],
   "activities": [
-    {
-      "labelId": "482423557440176233",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1797162463,
-      "endTimestamp": 1797166369,
-      "avgHr": 62,
-      "calories": 282
-    },
     {
       "labelId": "482328963738272146",
       "sportType": 100,
@@ -254,7 +245,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6\u00d7800 m",
+      "name": "Threshold 6×800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -268,7 +259,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3.0,
+      "distanceKm": 3,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -283,15 +274,6 @@
       "paceSecPerKm": 366,
       "avgHr": 150,
       "calories": 686
-    },
-    {
-      "labelId": "482288344621941036",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1796661766,
-      "endTimestamp": 1796662489,
-      "avgHr": 84,
-      "calories": 82
     },
     {
       "labelId": "482259877584994504",
@@ -371,15 +353,6 @@
       "calories": 169
     },
     {
-      "labelId": "481801535313969252",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794849481,
-      "endTimestamp": 1794850548,
-      "avgHr": 79,
-      "calories": 100
-    },
-    {
       "labelId": "481772671523127499",
       "sportType": 100,
       "name": "Long run 14 km",
@@ -402,24 +375,6 @@
       "calories": 595
     },
     {
-      "labelId": "481708633829179493",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794503372,
-      "endTimestamp": 1794504383,
-      "avgHr": 97,
-      "calories": 107
-    },
-    {
-      "labelId": "481708302313488484",
-      "sportType": 402,
-      "name": "Jeff Nippard Upper",
-      "startTimestamp": 1794501299,
-      "endTimestamp": 1794503255,
-      "avgHr": 90,
-      "calories": 102
-    },
-    {
       "labelId": "481675281262739856",
       "sportType": 100,
       "name": "Easy run 8 km",
@@ -429,33 +384,6 @@
       "paceSecPerKm": 367,
       "avgHr": 152,
       "calories": 636
-    },
-    {
-      "labelId": "481661529312231823",
-      "sportType": 402,
-      "name": "Calf Prehab",
-      "startTimestamp": 1794325893,
-      "endTimestamp": 1794326795,
-      "avgHr": 80,
-      "calories": 69
-    },
-    {
-      "labelId": "481660631932502016",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1794324402,
-      "endTimestamp": 1794325662,
-      "avgHr": 96,
-      "calories": 60
-    },
-    {
-      "labelId": "481638844907684046",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794243279,
-      "endTimestamp": 1794244319,
-      "avgHr": 88,
-      "calories": 110
     },
     {
       "labelId": "481612886662217733",
@@ -482,7 +410,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5\u00d71000 m",
+      "name": "Threshold 5×1000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -865,15 +793,6 @@
       "calories": 299
     },
     {
-      "labelId": "480412243316473956",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1789659529,
-      "endTimestamp": 1789661174,
-      "avgHr": 81,
-      "calories": 187
-    },
-    {
       "labelId": "480398651357692105",
       "sportType": 100,
       "name": "Aerobic run",
@@ -989,7 +908,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1.0,
+      "distanceKm": 1,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1081,15 +1000,6 @@
       "paceSecPerKm": 356,
       "avgHr": 155,
       "calories": 621
-    },
-    {
-      "labelId": "480037332668416103",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1788277848,
-      "endTimestamp": 1788280411,
-      "avgHr": 95,
-      "calories": 209
     },
     {
       "labelId": "480027965344743625",
@@ -1235,15 +1145,6 @@
       "calories": 13
     },
     {
-      "labelId": "479864791754637314",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1787634342,
-      "endTimestamp": 1787635640,
-      "avgHr": 89,
-      "calories": 108
-    },
-    {
       "labelId": "479823239825096704",
       "sportType": 100,
       "name": "Lucerne Run",
@@ -1299,26 +1200,147 @@
       "calories": 477
     },
     {
-      "labelId": "479702697541402724",
-      "sportType": 100,
-      "name": "Nottwil Run",
-      "startTimestamp": 1787031322,
-      "endTimestamp": 1787031581,
-      "distanceKm": 0.727,
-      "paceSecPerKm": 355,
-      "avgHr": 147,
-      "calories": 51
+      "labelId": "482493719763779684",
+      "sportType": 402,
+      "name": "Core",
+      "startTimestamp": 1797428126,
+      "endTimestamp": 1797429157,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 96,
+      "calories": 106
     },
     {
-      "labelId": "479702697270870219",
-      "sportType": 100,
-      "name": "Half-Marathon pace intervals",
-      "startTimestamp": 1787027387,
-      "endTimestamp": 1787031297,
-      "distanceKm": 12.08,
-      "paceSecPerKm": 311,
-      "avgHr": 159,
-      "calories": 814
+      "labelId": "482493086518247529",
+      "sportType": 402,
+      "name": "Jeff Nippard Upper",
+      "startTimestamp": 1797426257,
+      "endTimestamp": 1797428021,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 84,
+      "calories": 78
+    },
+    {
+      "labelId": "482423557440176233",
+      "sportType": 402,
+      "name": "Strength",
+      "startTimestamp": 1797162463,
+      "endTimestamp": 1797166369,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 62,
+      "calories": 282
+    },
+    {
+      "labelId": "482288344621941036",
+      "sportType": 402,
+      "name": "Strength",
+      "startTimestamp": 1796661766,
+      "endTimestamp": 1796662489,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 84,
+      "calories": 82
+    },
+    {
+      "labelId": "481801535313969252",
+      "sportType": 402,
+      "name": "Core",
+      "startTimestamp": 1794849481,
+      "endTimestamp": 1794850548,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 79,
+      "calories": 100
+    },
+    {
+      "labelId": "481708633829179493",
+      "sportType": 402,
+      "name": "Core",
+      "startTimestamp": 1794503372,
+      "endTimestamp": 1794504383,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 97,
+      "calories": 107
+    },
+    {
+      "labelId": "481708302313488484",
+      "sportType": 402,
+      "name": "Jeff Nippard Upper",
+      "startTimestamp": 1794501299,
+      "endTimestamp": 1794503255,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 90,
+      "calories": 102
+    },
+    {
+      "labelId": "481661529312231823",
+      "sportType": 402,
+      "name": "Calf Prehab",
+      "startTimestamp": 1794325893,
+      "endTimestamp": 1794326795,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 80,
+      "calories": 69
+    },
+    {
+      "labelId": "481660631932502016",
+      "sportType": 402,
+      "name": "Legday v2",
+      "startTimestamp": 1794324402,
+      "endTimestamp": 1794325662,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 96,
+      "calories": 60
+    },
+    {
+      "labelId": "481638844907684046",
+      "sportType": 402,
+      "name": "Core",
+      "startTimestamp": 1794243279,
+      "endTimestamp": 1794244319,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 88,
+      "calories": 110
+    },
+    {
+      "labelId": "480412243316473956",
+      "sportType": 402,
+      "name": "Strength",
+      "startTimestamp": 1789659529,
+      "endTimestamp": 1789661174,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 81,
+      "calories": 187
+    },
+    {
+      "labelId": "480037332668416103",
+      "sportType": 402,
+      "name": "Strength",
+      "startTimestamp": 1788277848,
+      "endTimestamp": 1788280411,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 95,
+      "calories": 209
+    },
+    {
+      "labelId": "479864791754637314",
+      "sportType": 402,
+      "name": "Legday v2",
+      "startTimestamp": 1787634342,
+      "endTimestamp": 1787635640,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 89,
+      "calories": 108
     }
   ]
 }
