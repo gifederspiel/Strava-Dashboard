@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:11:02.572Z",
+  "generatedAt": "2026-12-18T05:10:39Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-18",
+      "comment": "Optimized",
+      "short": 111,
+      "long": 105,
+      "ratio": 1.05
+    },
+    {
       "date": "2026-12-17",
       "comment": "Optimized",
-      "short": 104,
-      "long": 103,
-      "ratio": 1
+      "short": 129,
+      "long": 108,
+      "ratio": 1.19
     },
     {
       "date": "2026-12-16",
@@ -143,7 +150,7 @@
       "comment": "Optimized",
       "short": 96,
       "long": 96,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-11-28",
@@ -220,17 +227,43 @@
       "comment": "Optimized",
       "short": 98,
       "long": 98,
-      "ratio": 1
-    },
-    {
-      "date": "2026-11-17",
-      "comment": "Optimized",
-      "short": 110,
-      "long": 100,
-      "ratio": 1.1
+      "ratio": 1.0
     }
   ],
   "activities": [
+    {
+      "labelId": "482514012135784451",
+      "sportType": 100,
+      "name": "Lucerne Run",
+      "startTimestamp": 1797504137,
+      "endTimestamp": 1797504749,
+      "distanceKm": 1.67,
+      "paceSecPerKm": 366,
+      "avgHr": 155,
+      "calories": 131
+    },
+    {
+      "labelId": "482513801950822500",
+      "sportType": 103,
+      "name": "Threshold 5\u00d71000 m",
+      "startTimestamp": 1797502207,
+      "endTimestamp": 1797503999,
+      "distanceKm": 5.55,
+      "paceSecPerKm": 322,
+      "avgHr": 157,
+      "calories": 355
+    },
+    {
+      "labelId": "482513227773673574",
+      "sportType": 100,
+      "name": "Lucerne Run",
+      "startTimestamp": 1797500990,
+      "endTimestamp": 1797502129,
+      "distanceKm": 2.61,
+      "paceSecPerKm": 422,
+      "avgHr": 144,
+      "calories": 206
+    },
     {
       "labelId": "482328963738272146",
       "sportType": 100,
@@ -245,7 +278,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6×800 m",
+      "name": "Threshold 6\u00d7800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -259,7 +292,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3,
+      "distanceKm": 3.0,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -410,7 +443,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -597,7 +630,7 @@
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (cour se)",
+      "name": "Long run 10 easy + 10 race effort (course)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
@@ -908,7 +941,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1,
+      "distanceKm": 1.0,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1189,15 +1222,26 @@
       "calories": 574
     },
     {
-      "labelId": "479725582735671699",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1787114759,
-      "endTimestamp": 1787117044,
-      "distanceKm": 6.64,
-      "paceSecPerKm": 344,
-      "avgHr": 149,
-      "calories": 477
+      "labelId": "482519445275705546",
+      "sportType": 402,
+      "name": "Calf Prehab",
+      "startTimestamp": 1797523996,
+      "endTimestamp": 1797524923,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 100,
+      "calories": 77
+    },
+    {
+      "labelId": "482519096846483657",
+      "sportType": 402,
+      "name": "Legday v2",
+      "startTimestamp": 1797522054,
+      "endTimestamp": 1797523698,
+      "distanceKm": 0,
+      "paceSecPerKm": 0,
+      "avgHr": 115,
+      "calories": 86
     },
     {
       "labelId": "482493719763779684",
