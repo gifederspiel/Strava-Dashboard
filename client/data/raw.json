@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:10:39Z",
+  "generatedAt": "2026-12-19T05:10:43Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-19",
+      "comment": "Optimized",
+      "short": 118,
+      "long": 107,
+      "ratio": 1.1
+    },
+    {
       "date": "2026-12-18",
       "comment": "Optimized",
-      "short": 111,
-      "long": 105,
-      "ratio": 1.05
+      "short": 138,
+      "long": 110,
+      "ratio": 1.25
     },
     {
       "date": "2026-12-17",
@@ -221,13 +228,6 @@
       "short": 84,
       "long": 96,
       "ratio": 0.87
-    },
-    {
-      "date": "2026-11-18",
-      "comment": "Optimized",
-      "short": 98,
-      "long": 98,
-      "ratio": 1.0
     }
   ],
   "activities": [
@@ -1211,24 +1211,13 @@
       "calories": 393
     },
     {
-      "labelId": "479758423397793897",
-      "sportType": 100,
-      "name": "Strides",
-      "startTimestamp": 1787235577,
-      "endTimestamp": 1787238313,
-      "distanceKm": 7.5,
-      "paceSecPerKm": 347,
-      "avgHr": 157,
-      "calories": 574
-    },
-    {
       "labelId": "482519445275705546",
       "sportType": 402,
       "name": "Calf Prehab",
       "startTimestamp": 1797523996,
       "endTimestamp": 1797524923,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 100,
       "calories": 77
     },
@@ -1238,8 +1227,8 @@
       "name": "Legday v2",
       "startTimestamp": 1797522054,
       "endTimestamp": 1797523698,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 115,
       "calories": 86
     },
@@ -1249,8 +1238,8 @@
       "name": "Core",
       "startTimestamp": 1797428126,
       "endTimestamp": 1797429157,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 96,
       "calories": 106
     },
@@ -1260,8 +1249,8 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1797426257,
       "endTimestamp": 1797428021,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 84,
       "calories": 78
     },
@@ -1271,8 +1260,8 @@
       "name": "Strength",
       "startTimestamp": 1797162463,
       "endTimestamp": 1797166369,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 62,
       "calories": 282
     },
@@ -1282,8 +1271,8 @@
       "name": "Strength",
       "startTimestamp": 1796661766,
       "endTimestamp": 1796662489,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 84,
       "calories": 82
     },
@@ -1293,8 +1282,8 @@
       "name": "Core",
       "startTimestamp": 1794849481,
       "endTimestamp": 1794850548,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 79,
       "calories": 100
     },
@@ -1304,8 +1293,8 @@
       "name": "Core",
       "startTimestamp": 1794503372,
       "endTimestamp": 1794504383,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 97,
       "calories": 107
     },
@@ -1315,8 +1304,8 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1794501299,
       "endTimestamp": 1794503255,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 90,
       "calories": 102
     },
@@ -1326,8 +1315,8 @@
       "name": "Calf Prehab",
       "startTimestamp": 1794325893,
       "endTimestamp": 1794326795,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 80,
       "calories": 69
     },
@@ -1337,8 +1326,8 @@
       "name": "Legday v2",
       "startTimestamp": 1794324402,
       "endTimestamp": 1794325662,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 96,
       "calories": 60
     },
@@ -1348,8 +1337,8 @@
       "name": "Core",
       "startTimestamp": 1794243279,
       "endTimestamp": 1794244319,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 88,
       "calories": 110
     },
@@ -1359,8 +1348,8 @@
       "name": "Strength",
       "startTimestamp": 1789659529,
       "endTimestamp": 1789661174,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 81,
       "calories": 187
     },
@@ -1370,8 +1359,8 @@
       "name": "Strength",
       "startTimestamp": 1788277848,
       "endTimestamp": 1788280411,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 95,
       "calories": 209
     },
@@ -1381,8 +1370,8 @@
       "name": "Legday v2",
       "startTimestamp": 1787634342,
       "endTimestamp": 1787635640,
-      "distanceKm": 0,
-      "paceSecPerKm": 0,
+      "distanceKm": null,
+      "paceSecPerKm": null,
       "avgHr": 89,
       "calories": 108
     }
