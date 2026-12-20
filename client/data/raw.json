@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:10:43Z",
+  "generatedAt": "2026-12-20T05:10:31.476Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-20",
+      "comment": "Optimized",
+      "short": 105,
+      "long": 105,
+      "ratio": 1
+    },
+    {
       "date": "2026-12-19",
       "comment": "Optimized",
-      "short": 118,
-      "long": 107,
-      "ratio": 1.1
+      "short": 123,
+      "long": 108,
+      "ratio": 1.13
     },
     {
       "date": "2026-12-18",
@@ -157,7 +164,7 @@
       "comment": "Optimized",
       "short": 96,
       "long": 96,
-      "ratio": 1.0
+      "ratio": 1
     },
     {
       "date": "2026-11-28",
@@ -221,13 +228,6 @@
       "short": 72,
       "long": 94,
       "ratio": 0.76
-    },
-    {
-      "date": "2026-11-19",
-      "comment": "Maintaining",
-      "short": 84,
-      "long": 96,
-      "ratio": 0.87
     }
   ],
   "activities": [
@@ -238,20 +238,20 @@
       "startTimestamp": 1797504137,
       "endTimestamp": 1797504749,
       "distanceKm": 1.67,
-      "paceSecPerKm": 366,
       "avgHr": 155,
-      "calories": 131
+      "calories": 131,
+      "paceSecPerKm": 366
     },
     {
       "labelId": "482513801950822500",
       "sportType": 103,
-      "name": "Threshold 5\u00d71000 m",
+      "name": "Threshold 5×1000 m",
       "startTimestamp": 1797502207,
       "endTimestamp": 1797503999,
       "distanceKm": 5.55,
-      "paceSecPerKm": 322,
       "avgHr": 157,
-      "calories": 355
+      "calories": 355,
+      "paceSecPerKm": 322
     },
     {
       "labelId": "482513227773673574",
@@ -260,9 +260,9 @@
       "startTimestamp": 1797500990,
       "endTimestamp": 1797502129,
       "distanceKm": 2.61,
-      "paceSecPerKm": 422,
       "avgHr": 144,
-      "calories": 206
+      "calories": 206,
+      "paceSecPerKm": 422
     },
     {
       "labelId": "482328963738272146",
@@ -271,20 +271,20 @@
       "startTimestamp": 1796814494,
       "endTimestamp": 1796815384,
       "distanceKm": 1.84,
-      "paceSecPerKm": 349,
       "avgHr": 141,
-      "calories": 121
+      "calories": 121,
+      "paceSecPerKm": 349
     },
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6\u00d7800 m",
+      "name": "Threshold 6×800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
-      "paceSecPerKm": 346,
       "avgHr": 155,
-      "calories": 393
+      "calories": 393,
+      "paceSecPerKm": 346
     },
     {
       "labelId": "482328059117076586",
@@ -292,10 +292,10 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3.0,
-      "paceSecPerKm": 381,
+      "distanceKm": 3,
       "avgHr": 139,
-      "calories": 211
+      "calories": 211,
+      "paceSecPerKm": 381
     },
     {
       "labelId": "482305299542212712",
@@ -304,9 +304,9 @@
       "startTimestamp": 1796725836,
       "endTimestamp": 1796729168,
       "distanceKm": 9.01,
-      "paceSecPerKm": 366,
       "avgHr": 150,
-      "calories": 686
+      "calories": 686,
+      "paceSecPerKm": 366
     },
     {
       "labelId": "482259877584994504",
@@ -315,9 +315,9 @@
       "startTimestamp": 1796552068,
       "endTimestamp": 1796558022,
       "distanceKm": 16.13,
-      "paceSecPerKm": 362,
       "avgHr": 156,
-      "calories": 1299
+      "calories": 1299,
+      "paceSecPerKm": 362
     },
     {
       "labelId": "482219187064832303",
@@ -326,9 +326,9 @@
       "startTimestamp": 1796403491,
       "endTimestamp": 1796406438,
       "distanceKm": 8.5,
-      "paceSecPerKm": 338,
       "avgHr": 151,
-      "calories": 606
+      "calories": 606,
+      "paceSecPerKm": 338
     },
     {
       "labelId": "482163002987020489",
@@ -337,9 +337,9 @@
       "startTimestamp": 1796193827,
       "endTimestamp": 1796197132,
       "distanceKm": 9.05,
-      "paceSecPerKm": 360,
       "avgHr": 150,
-      "calories": 682
+      "calories": 682,
+      "paceSecPerKm": 360
     },
     {
       "labelId": "482094998347612360",
@@ -348,9 +348,9 @@
       "startTimestamp": 1795940500,
       "endTimestamp": 1795945758,
       "distanceKm": 15.01,
-      "paceSecPerKm": 347,
       "avgHr": 155,
-      "calories": 1137
+      "calories": 1137,
+      "paceSecPerKm": 347
     },
     {
       "labelId": "482033264373039307",
@@ -359,9 +359,9 @@
       "startTimestamp": 1795710975,
       "endTimestamp": 1795713823,
       "distanceKm": 8.03,
-      "paceSecPerKm": 350,
       "avgHr": 148,
-      "calories": 573
+      "calories": 573,
+      "paceSecPerKm": 350
     },
     {
       "labelId": "481985254154862793",
@@ -370,9 +370,9 @@
       "startTimestamp": 1795531231,
       "endTimestamp": 1795534678,
       "distanceKm": 10.01,
-      "paceSecPerKm": 342,
       "avgHr": 156,
-      "calories": 759
+      "calories": 759,
+      "paceSecPerKm": 342
     },
     {
       "labelId": "481837115894694189",
@@ -381,9 +381,9 @@
       "startTimestamp": 1794982270,
       "endTimestamp": 1794983070,
       "distanceKm": 2.29,
-      "paceSecPerKm": 350,
       "avgHr": 151,
-      "calories": 169
+      "calories": 169,
+      "paceSecPerKm": 350
     },
     {
       "labelId": "481772671523127499",
@@ -392,9 +392,9 @@
       "startTimestamp": 1794737767,
       "endTimestamp": 1794743032,
       "distanceKm": 14.01,
-      "paceSecPerKm": 358,
       "avgHr": 153,
-      "calories": 1081
+      "calories": 1081,
+      "paceSecPerKm": 358
     },
     {
       "labelId": "481731202003272179",
@@ -403,9 +403,9 @@
       "startTimestamp": 1794585758,
       "endTimestamp": 1794588543,
       "distanceKm": 8.27,
-      "paceSecPerKm": 335,
       "avgHr": 151,
-      "calories": 595
+      "calories": 595,
+      "paceSecPerKm": 335
     },
     {
       "labelId": "481675281262739856",
@@ -414,9 +414,9 @@
       "startTimestamp": 1794377240,
       "endTimestamp": 1794380233,
       "distanceKm": 8.02,
-      "paceSecPerKm": 367,
       "avgHr": 152,
-      "calories": 636
+      "calories": 636,
+      "paceSecPerKm": 367
     },
     {
       "labelId": "481612886662217733",
@@ -425,9 +425,9 @@
       "startTimestamp": 1794143101,
       "endTimestamp": 1794147793,
       "distanceKm": 13.01,
-      "paceSecPerKm": 355,
       "avgHr": 155,
-      "calories": 1027
+      "calories": 1027,
+      "paceSecPerKm": 355
     },
     {
       "labelId": "481536365914259460",
@@ -436,20 +436,20 @@
       "startTimestamp": 1793861991,
       "endTimestamp": 1793862602,
       "distanceKm": 1.73,
-      "paceSecPerKm": 348,
       "avgHr": 160,
-      "calories": 142
+      "calories": 142,
+      "paceSecPerKm": 348
     },
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5\u00d71000 m",
+      "name": "Threshold 5×1000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
-      "paceSecPerKm": 341,
       "avgHr": 152,
-      "calories": 415
+      "calories": 415,
+      "paceSecPerKm": 341
     },
     {
       "labelId": "481512841841508455",
@@ -458,9 +458,9 @@
       "startTimestamp": 1793772820,
       "endTimestamp": 1793775095,
       "distanceKm": 6.14,
-      "paceSecPerKm": 356,
       "avgHr": 152,
-      "calories": 466
+      "calories": 466,
+      "paceSecPerKm": 356
     },
     {
       "labelId": "481285118380507439",
@@ -469,9 +469,9 @@
       "startTimestamp": 1792920006,
       "endTimestamp": 1792925891,
       "distanceKm": 21.31,
-      "paceSecPerKm": 276,
       "avgHr": 179,
-      "calories": 1616
+      "calories": 1616,
+      "paceSecPerKm": 276
     },
     {
       "labelId": "481285118380507438",
@@ -480,9 +480,9 @@
       "startTimestamp": 1792918049,
       "endTimestamp": 1792919067,
       "distanceKm": 1.7,
-      "paceSecPerKm": 382,
       "avgHr": 148,
-      "calories": 132
+      "calories": 132,
+      "paceSecPerKm": 382
     },
     {
       "labelId": "481260382856445960",
@@ -491,9 +491,9 @@
       "startTimestamp": 1792831922,
       "endTimestamp": 1792834623,
       "distanceKm": 5.88,
-      "paceSecPerKm": 389,
       "avgHr": 150,
-      "calories": 478
+      "calories": 478,
+      "paceSecPerKm": 389
     },
     {
       "labelId": "481214475832164353",
@@ -502,9 +502,9 @@
       "startTimestamp": 1792661532,
       "endTimestamp": 1792663463,
       "distanceKm": 6.25,
-      "paceSecPerKm": 306,
       "avgHr": 162,
-      "calories": 451
+      "calories": 451,
+      "paceSecPerKm": 306
     },
     {
       "labelId": "481200766833426535",
@@ -513,9 +513,9 @@
       "startTimestamp": 1792560732,
       "endTimestamp": 1792562587,
       "distanceKm": 5.17,
-      "paceSecPerKm": 346,
       "avgHr": 155,
-      "calories": 391
+      "calories": 391,
+      "paceSecPerKm": 346
     },
     {
       "labelId": "481163873869660168",
@@ -524,9 +524,9 @@
       "startTimestamp": 1792474579,
       "endTimestamp": 1792474781,
       "distanceKm": 0.558,
-      "paceSecPerKm": 363,
       "avgHr": 157,
-      "calories": 45
+      "calories": 45,
+      "paceSecPerKm": 363
     },
     {
       "labelId": "481163873869660165",
@@ -535,9 +535,9 @@
       "startTimestamp": 1792472315,
       "endTimestamp": 1792474537,
       "distanceKm": 6.02,
-      "paceSecPerKm": 369,
       "avgHr": 151,
-      "calories": 468
+      "calories": 468,
+      "paceSecPerKm": 369
     },
     {
       "labelId": "481121887074681232",
@@ -546,9 +546,9 @@
       "startTimestamp": 1792317019,
       "endTimestamp": 1792317871,
       "distanceKm": 2.77,
-      "paceSecPerKm": 278,
       "avgHr": 154,
-      "calories": 166
+      "calories": 166,
+      "paceSecPerKm": 278
     },
     {
       "labelId": "481121886804148528",
@@ -557,9 +557,9 @@
       "startTimestamp": 1792314259,
       "endTimestamp": 1792314979,
       "distanceKm": 1.07,
-      "paceSecPerKm": 628,
       "avgHr": 127,
-      "calories": 106
+      "calories": 106,
+      "paceSecPerKm": 628
     },
     {
       "labelId": "481096782988739060",
@@ -568,9 +568,9 @@
       "startTimestamp": 1792220627,
       "endTimestamp": 1792225142,
       "distanceKm": 14.02,
-      "paceSecPerKm": 320,
       "avgHr": 160,
-      "calories": 1034
+      "calories": 1034,
+      "paceSecPerKm": 320
     },
     {
       "labelId": "481082831592783875",
@@ -579,9 +579,9 @@
       "startTimestamp": 1792145584,
       "endTimestamp": 1792147583,
       "distanceKm": 5.76,
-      "paceSecPerKm": 347,
       "avgHr": 153,
-      "calories": 428
+      "calories": 428,
+      "paceSecPerKm": 347
     },
     {
       "labelId": "481052700788686951",
@@ -590,9 +590,9 @@
       "startTimestamp": 1792058243,
       "endTimestamp": 1792060939,
       "distanceKm": 7.83,
-      "paceSecPerKm": 344,
       "avgHr": 156,
-      "calories": 597
+      "calories": 597,
+      "paceSecPerKm": 344
     },
     {
       "labelId": "481025753627001033",
@@ -601,9 +601,9 @@
       "startTimestamp": 1791958141,
       "endTimestamp": 1791960281,
       "distanceKm": 7.21,
-      "paceSecPerKm": 297,
       "avgHr": 164,
-      "calories": 513
+      "calories": 513,
+      "paceSecPerKm": 297
     },
     {
       "labelId": "481025036365365352",
@@ -612,9 +612,9 @@
       "startTimestamp": 1791957357,
       "endTimestamp": 1791957889,
       "distanceKm": 1.32,
-      "paceSecPerKm": 394,
       "avgHr": 143,
-      "calories": 97
+      "calories": 97,
+      "paceSecPerKm": 394
     },
     {
       "labelId": "481003616828686438",
@@ -623,20 +623,20 @@
       "startTimestamp": 1791875099,
       "endTimestamp": 1791878032,
       "distanceKm": 8.16,
-      "paceSecPerKm": 353,
       "avgHr": 153,
-      "calories": 617
+      "calories": 617,
+      "paceSecPerKm": 353
     },
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (course)",
+      "name": "Long run 10 easy + 10 race effort (cour se)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
-      "paceSecPerKm": 322,
       "avgHr": 164,
-      "calories": 1546
+      "calories": 1546,
+      "paceSecPerKm": 322
     },
     {
       "labelId": "480913347621978211",
@@ -645,9 +645,9 @@
       "startTimestamp": 1791539561,
       "endTimestamp": 1791541804,
       "distanceKm": 6.35,
-      "paceSecPerKm": 353,
       "avgHr": 155,
-      "calories": 491
+      "calories": 491,
+      "paceSecPerKm": 353
     },
     {
       "labelId": "480885988680302694",
@@ -656,9 +656,9 @@
       "startTimestamp": 1791437279,
       "endTimestamp": 1791439892,
       "distanceKm": 7.23,
-      "paceSecPerKm": 353,
       "avgHr": 152,
-      "calories": 540
+      "calories": 540,
+      "paceSecPerKm": 353
     },
     {
       "labelId": "480862916919197703",
@@ -667,9 +667,9 @@
       "startTimestamp": 1791353638,
       "endTimestamp": 1791353949,
       "distanceKm": 0.84,
-      "paceSecPerKm": 370,
       "avgHr": 144,
-      "calories": 60
+      "calories": 60,
+      "paceSecPerKm": 370
     },
     {
       "labelId": "480862799881338979",
@@ -678,9 +678,9 @@
       "startTimestamp": 1791351219,
       "endTimestamp": 1791353436,
       "distanceKm": 7.62,
-      "paceSecPerKm": 291,
       "avgHr": 170,
-      "calories": 565
+      "calories": 565,
+      "paceSecPerKm": 291
     },
     {
       "labelId": "480862028666273894",
@@ -689,9 +689,9 @@
       "startTimestamp": 1791350348,
       "endTimestamp": 1791351072,
       "distanceKm": 1.62,
-      "paceSecPerKm": 429,
       "avgHr": 145,
-      "calories": 133
+      "calories": 133,
+      "paceSecPerKm": 429
     },
     {
       "labelId": "480842287388065993",
@@ -700,9 +700,9 @@
       "startTimestamp": 1791273846,
       "endTimestamp": 1791276711,
       "distanceKm": 8.12,
-      "paceSecPerKm": 352,
       "avgHr": 154,
-      "calories": 621
+      "calories": 621,
+      "paceSecPerKm": 352
     },
     {
       "labelId": "480793610642555085",
@@ -711,9 +711,9 @@
       "startTimestamp": 1791089991,
       "endTimestamp": 1791095328,
       "distanceKm": 17.51,
-      "paceSecPerKm": 304,
       "avgHr": 166,
-      "calories": 1304
+      "calories": 1304,
+      "paceSecPerKm": 304
     },
     {
       "labelId": "480746418078777450",
@@ -722,9 +722,9 @@
       "startTimestamp": 1790919425,
       "endTimestamp": 1790922681,
       "distanceKm": 9.21,
-      "paceSecPerKm": 346,
       "avgHr": 151,
-      "calories": 676
+      "calories": 676,
+      "paceSecPerKm": 346
     },
     {
       "labelId": "480699984918905033",
@@ -733,9 +733,9 @@
       "startTimestamp": 1790744551,
       "endTimestamp": 1790746971,
       "distanceKm": 6.68,
-      "paceSecPerKm": 362,
       "avgHr": 144,
-      "calories": 473
+      "calories": 473,
+      "paceSecPerKm": 362
     },
     {
       "labelId": "480679441287119150",
@@ -744,9 +744,9 @@
       "startTimestamp": 1790669458,
       "endTimestamp": 1790673003,
       "distanceKm": 11.21,
-      "paceSecPerKm": 316,
       "avgHr": 170,
-      "calories": 839
+      "calories": 839,
+      "paceSecPerKm": 316
     },
     {
       "labelId": "480679119701442661",
@@ -755,9 +755,9 @@
       "startTimestamp": 1790668539,
       "endTimestamp": 1790669290,
       "distanceKm": 1.68,
-      "paceSecPerKm": 447,
       "avgHr": 150,
-      "calories": 155
+      "calories": 155,
+      "paceSecPerKm": 447
     },
     {
       "labelId": "480634488278253869",
@@ -766,9 +766,9 @@
       "startTimestamp": 1790498766,
       "endTimestamp": 1790501527,
       "distanceKm": 7.72,
-      "paceSecPerKm": 357,
       "avgHr": 147,
-      "calories": 552
+      "calories": 552,
+      "paceSecPerKm": 357
     },
     {
       "labelId": "480610069510128024",
@@ -777,9 +777,9 @@
       "startTimestamp": 1790410740,
       "endTimestamp": 1790415184,
       "distanceKm": 12.4,
-      "paceSecPerKm": 351,
       "avgHr": 159,
-      "calories": 989
+      "calories": 989,
+      "paceSecPerKm": 351
     },
     {
       "labelId": "480517470822629680",
@@ -788,9 +788,9 @@
       "startTimestamp": 1790065104,
       "endTimestamp": 1790065257,
       "distanceKm": 0.448,
-      "paceSecPerKm": 341,
       "avgHr": 148,
-      "calories": 30
+      "calories": 30,
+      "paceSecPerKm": 341
     },
     {
       "labelId": "480517470822629679",
@@ -799,9 +799,9 @@
       "startTimestamp": 1790062994,
       "endTimestamp": 1790064997,
       "distanceKm": 6.55,
-      "paceSecPerKm": 306,
       "avgHr": 166,
-      "calories": 477
+      "calories": 477,
+      "paceSecPerKm": 306
     },
     {
       "labelId": "480516369698291714",
@@ -810,9 +810,9 @@
       "startTimestamp": 1790062044,
       "endTimestamp": 1790062951,
       "distanceKm": 2.02,
-      "paceSecPerKm": 429,
       "avgHr": 147,
-      "calories": 174
+      "calories": 174,
+      "paceSecPerKm": 429
     },
     {
       "labelId": "480504831807619073",
@@ -821,9 +821,9 @@
       "startTimestamp": 1790002655,
       "endTimestamp": 1790004180,
       "distanceKm": 4.44,
-      "paceSecPerKm": 338,
       "avgHr": 146,
-      "calories": 299
+      "calories": 299,
+      "paceSecPerKm": 338
     },
     {
       "labelId": "480398651357692105",
@@ -832,9 +832,9 @@
       "startTimestamp": 1789621517,
       "endTimestamp": 1789624412,
       "distanceKm": 8.01,
-      "paceSecPerKm": 352,
       "avgHr": 147,
-      "calories": 570
+      "calories": 570,
+      "paceSecPerKm": 352
     },
     {
       "labelId": "480376154587431412",
@@ -843,9 +843,9 @@
       "startTimestamp": 1789540304,
       "endTimestamp": 1789540608,
       "distanceKm": 0.88,
-      "paceSecPerKm": 345,
       "avgHr": 148,
-      "calories": 60
+      "calories": 60,
+      "paceSecPerKm": 345
     },
     {
       "labelId": "480375151173599532",
@@ -854,9 +854,9 @@
       "startTimestamp": 1789536160,
       "endTimestamp": 1789540100,
       "distanceKm": 13.01,
-      "paceSecPerKm": 302,
       "avgHr": 167,
-      "calories": 899
+      "calories": 899,
+      "paceSecPerKm": 302
     },
     {
       "labelId": "480374939648557658",
@@ -865,9 +865,9 @@
       "startTimestamp": 1789535437,
       "endTimestamp": 1789536091,
       "distanceKm": 1.34,
-      "paceSecPerKm": 466,
       "avgHr": 136,
-      "calories": 110
+      "calories": 110,
+      "paceSecPerKm": 466
     },
     {
       "labelId": "480353235029229774",
@@ -876,9 +876,9 @@
       "startTimestamp": 1789451635,
       "endTimestamp": 1789455223,
       "distanceKm": 10.01,
-      "paceSecPerKm": 351,
       "avgHr": 151,
-      "calories": 726
+      "calories": 726,
+      "paceSecPerKm": 351
     },
     {
       "labelId": "480309444350083275",
@@ -887,9 +887,9 @@
       "startTimestamp": 1789286366,
       "endTimestamp": 1789292068,
       "distanceKm": 18.03,
-      "paceSecPerKm": 310,
       "avgHr": 167,
-      "calories": 1356
+      "calories": 1356,
+      "paceSecPerKm": 310
     },
     {
       "labelId": "480286196226883795",
@@ -898,9 +898,9 @@
       "startTimestamp": 1789203074,
       "endTimestamp": 1789205451,
       "distanceKm": 6.5,
-      "paceSecPerKm": 352,
       "avgHr": 154,
-      "calories": 487
+      "calories": 487,
+      "paceSecPerKm": 352
     },
     {
       "labelId": "480261397891022851",
@@ -909,9 +909,9 @@
       "startTimestamp": 1789112698,
       "endTimestamp": 1789113088,
       "distanceKm": 1.01,
-      "paceSecPerKm": 387,
       "avgHr": 144,
-      "calories": 75
+      "calories": 75,
+      "paceSecPerKm": 387
     },
     {
       "labelId": "480261049463898116",
@@ -920,9 +920,9 @@
       "startTimestamp": 1789108703,
       "endTimestamp": 1789112565,
       "distanceKm": 9.53,
-      "paceSecPerKm": 345,
       "avgHr": 151,
-      "calories": 658
+      "calories": 658,
+      "paceSecPerKm": 345
     },
     {
       "labelId": "480237287286800486",
@@ -931,9 +931,9 @@
       "startTimestamp": 1789020303,
       "endTimestamp": 1789023166,
       "distanceKm": 8.01,
-      "paceSecPerKm": 348,
       "avgHr": 152,
-      "calories": 582
+      "calories": 582,
+      "paceSecPerKm": 348
     },
     {
       "labelId": "480217054769610953",
@@ -941,10 +941,10 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1.0,
-      "paceSecPerKm": 372,
+      "distanceKm": 1,
       "avgHr": 148,
-      "calories": 75
+      "calories": 75,
+      "paceSecPerKm": 372
     },
     {
       "labelId": "480216911964045417",
@@ -953,9 +953,9 @@
       "startTimestamp": 1788943340,
       "endTimestamp": 1788947169,
       "distanceKm": 12.42,
-      "paceSecPerKm": 307,
       "avgHr": 168,
-      "calories": 861
+      "calories": 861,
+      "paceSecPerKm": 307
     },
     {
       "labelId": "480216911964045413",
@@ -964,9 +964,9 @@
       "startTimestamp": 1788942328,
       "endTimestamp": 1788943282,
       "distanceKm": 1.52,
-      "paceSecPerKm": 495,
       "avgHr": 133,
-      "calories": 112
+      "calories": 112,
+      "paceSecPerKm": 495
     },
     {
       "labelId": "480194824289419465",
@@ -975,9 +975,9 @@
       "startTimestamp": 1788857763,
       "endTimestamp": 1788863342,
       "distanceKm": 10.01,
-      "paceSecPerKm": 390,
       "avgHr": 145,
-      "calories": 754
+      "calories": 754,
+      "paceSecPerKm": 390
     },
     {
       "labelId": "480146207943983121",
@@ -986,9 +986,9 @@
       "startTimestamp": 1788681608,
       "endTimestamp": 1788684224,
       "distanceKm": 10.07,
-      "paceSecPerKm": 260,
       "avgHr": 188,
-      "calories": 752
+      "calories": 752,
+      "paceSecPerKm": 260
     },
     {
       "labelId": "480145392973938994",
@@ -997,9 +997,9 @@
       "startTimestamp": 1788679512,
       "endTimestamp": 1788680794,
       "distanceKm": 2.49,
-      "paceSecPerKm": 385,
       "avgHr": 154,
-      "calories": 201
+      "calories": 201,
+      "paceSecPerKm": 385
     },
     {
       "labelId": "480122180284219395",
@@ -1008,9 +1008,9 @@
       "startTimestamp": 1788592561,
       "endTimestamp": 1788594373,
       "distanceKm": 4.94,
-      "paceSecPerKm": 367,
       "avgHr": 152,
-      "calories": 397
+      "calories": 397,
+      "paceSecPerKm": 367
     },
     {
       "labelId": "480073389187301977",
@@ -1019,9 +1019,9 @@
       "startTimestamp": 1788410387,
       "endTimestamp": 1788414733,
       "distanceKm": 12.04,
-      "paceSecPerKm": 348,
       "avgHr": 150,
-      "calories": 900
+      "calories": 900,
+      "paceSecPerKm": 348
     },
     {
       "labelId": "480050120130331024",
@@ -1030,9 +1030,9 @@
       "startTimestamp": 1788323650,
       "endTimestamp": 1788326394,
       "distanceKm": 7.71,
-      "paceSecPerKm": 356,
       "avgHr": 155,
-      "calories": 621
+      "calories": 621,
+      "paceSecPerKm": 356
     },
     {
       "labelId": "480027965344743625",
@@ -1041,9 +1041,9 @@
       "startTimestamp": 1788242874,
       "endTimestamp": 1788243507,
       "distanceKm": 1.79,
-      "paceSecPerKm": 353,
       "avgHr": 159,
-      "calories": 148
+      "calories": 148,
+      "paceSecPerKm": 353
     },
     {
       "labelId": "480026867982696647",
@@ -1052,9 +1052,9 @@
       "startTimestamp": 1788238695,
       "endTimestamp": 1788242647,
       "distanceKm": 13.02,
-      "paceSecPerKm": 303,
       "avgHr": 161,
-      "calories": 946
+      "calories": 946,
+      "paceSecPerKm": 303
     },
     {
       "labelId": "480026670682636488",
@@ -1063,9 +1063,9 @@
       "startTimestamp": 1788237563,
       "endTimestamp": 1788238659,
       "distanceKm": 2.4,
-      "paceSecPerKm": 438,
       "avgHr": 146,
-      "calories": 215
+      "calories": 215,
+      "paceSecPerKm": 438
     },
     {
       "labelId": "480003987618168832",
@@ -1074,9 +1074,9 @@
       "startTimestamp": 1788150723,
       "endTimestamp": 1788154178,
       "distanceKm": 10.01,
-      "paceSecPerKm": 345,
       "avgHr": 152,
-      "calories": 755
+      "calories": 755,
+      "paceSecPerKm": 345
     },
     {
       "labelId": "479961505557676139",
@@ -1085,9 +1085,9 @@
       "startTimestamp": 1787989763,
       "endTimestamp": 1787995312,
       "distanceKm": 15.01,
-      "paceSecPerKm": 354,
       "avgHr": 152,
-      "calories": 1160
+      "calories": 1160,
+      "paceSecPerKm": 354
     },
     {
       "labelId": "479921724230500461",
@@ -1096,9 +1096,9 @@
       "startTimestamp": 1787844927,
       "endTimestamp": 1787847373,
       "distanceKm": 6.19,
-      "paceSecPerKm": 395,
       "avgHr": 144,
-      "calories": 491
+      "calories": 491,
+      "paceSecPerKm": 395
     },
     {
       "labelId": "479900478637899978",
@@ -1107,9 +1107,9 @@
       "startTimestamp": 1787767771,
       "endTimestamp": 1787768569,
       "distanceKm": 2.28,
-      "paceSecPerKm": 349,
       "avgHr": 153,
-      "calories": 175
+      "calories": 175,
+      "paceSecPerKm": 349
     },
     {
       "labelId": "479900221206200326",
@@ -1118,9 +1118,9 @@
       "startTimestamp": 1787767111,
       "endTimestamp": 1787767235,
       "distanceKm": 0.175,
-      "paceSecPerKm": 709,
       "avgHr": 121,
-      "calories": 18
+      "calories": 18,
+      "paceSecPerKm": 709
     },
     {
       "labelId": "479900221206200324",
@@ -1129,9 +1129,9 @@
       "startTimestamp": 1787765175,
       "endTimestamp": 1787767085,
       "distanceKm": 4.7,
-      "paceSecPerKm": 358,
       "avgHr": 153,
-      "calories": 377
+      "calories": 377,
+      "paceSecPerKm": 358
     },
     {
       "labelId": "479899507167887367",
@@ -1140,9 +1140,9 @@
       "startTimestamp": 1787764063,
       "endTimestamp": 1787764539,
       "distanceKm": 1.33,
-      "paceSecPerKm": 357,
       "avgHr": 149,
-      "calories": 98
+      "calories": 98,
+      "paceSecPerKm": 357
     },
     {
       "labelId": "479899124649459720",
@@ -1151,9 +1151,9 @@
       "startTimestamp": 1787762104,
       "endTimestamp": 1787763530,
       "distanceKm": 3.81,
-      "paceSecPerKm": 328,
       "avgHr": 152,
-      "calories": 273
+      "calories": 273,
+      "paceSecPerKm": 328
     },
     {
       "labelId": "479875998129619247",
@@ -1162,9 +1162,9 @@
       "startTimestamp": 1787671586,
       "endTimestamp": 1787674537,
       "distanceKm": 8.01,
-      "paceSecPerKm": 358,
       "avgHr": 151,
-      "calories": 621
+      "calories": 621,
+      "paceSecPerKm": 358
     },
     {
       "labelId": "479874429124378625",
@@ -1173,9 +1173,9 @@
       "startTimestamp": 1787671452,
       "endTimestamp": 1787671534,
       "distanceKm": 0.233,
-      "paceSecPerKm": 349,
       "avgHr": 117,
-      "calories": 13
+      "calories": 13,
+      "paceSecPerKm": 349
     },
     {
       "labelId": "479823239825096704",
@@ -1184,9 +1184,9 @@
       "startTimestamp": 1787480366,
       "endTimestamp": 1787480846,
       "distanceKm": 1.24,
-      "paceSecPerKm": 387,
       "avgHr": 158,
-      "calories": 111
+      "calories": 111,
+      "paceSecPerKm": 387
     },
     {
       "labelId": "479822196416479336",
@@ -1195,20 +1195,9 @@
       "startTimestamp": 1787475537,
       "endTimestamp": 1787480275,
       "distanceKm": 15.02,
-      "paceSecPerKm": 313,
       "avgHr": 166,
-      "calories": 1175
-    },
-    {
-      "labelId": "479771621834391552",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1787286611,
-      "endTimestamp": 1787288550,
-      "distanceKm": 5.01,
-      "paceSecPerKm": 380,
-      "avgHr": 147,
-      "calories": 393
+      "calories": 1175,
+      "paceSecPerKm": 313
     },
     {
       "labelId": "482519445275705546",
@@ -1216,8 +1205,7 @@
       "name": "Calf Prehab",
       "startTimestamp": 1797523996,
       "endTimestamp": 1797524923,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 100,
       "calories": 77
     },
@@ -1227,8 +1215,7 @@
       "name": "Legday v2",
       "startTimestamp": 1797522054,
       "endTimestamp": 1797523698,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 115,
       "calories": 86
     },
@@ -1238,8 +1225,7 @@
       "name": "Core",
       "startTimestamp": 1797428126,
       "endTimestamp": 1797429157,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 96,
       "calories": 106
     },
@@ -1249,8 +1235,7 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1797426257,
       "endTimestamp": 1797428021,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 84,
       "calories": 78
     },
@@ -1260,8 +1245,7 @@
       "name": "Strength",
       "startTimestamp": 1797162463,
       "endTimestamp": 1797166369,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 62,
       "calories": 282
     },
@@ -1271,8 +1255,7 @@
       "name": "Strength",
       "startTimestamp": 1796661766,
       "endTimestamp": 1796662489,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 84,
       "calories": 82
     },
@@ -1282,8 +1265,7 @@
       "name": "Core",
       "startTimestamp": 1794849481,
       "endTimestamp": 1794850548,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 79,
       "calories": 100
     },
@@ -1293,8 +1275,7 @@
       "name": "Core",
       "startTimestamp": 1794503372,
       "endTimestamp": 1794504383,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 97,
       "calories": 107
     },
@@ -1304,8 +1285,7 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1794501299,
       "endTimestamp": 1794503255,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 90,
       "calories": 102
     },
@@ -1315,8 +1295,7 @@
       "name": "Calf Prehab",
       "startTimestamp": 1794325893,
       "endTimestamp": 1794326795,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 80,
       "calories": 69
     },
@@ -1326,8 +1305,7 @@
       "name": "Legday v2",
       "startTimestamp": 1794324402,
       "endTimestamp": 1794325662,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 96,
       "calories": 60
     },
@@ -1337,8 +1315,7 @@
       "name": "Core",
       "startTimestamp": 1794243279,
       "endTimestamp": 1794244319,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 88,
       "calories": 110
     },
@@ -1348,8 +1325,7 @@
       "name": "Strength",
       "startTimestamp": 1789659529,
       "endTimestamp": 1789661174,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 81,
       "calories": 187
     },
@@ -1359,8 +1335,7 @@
       "name": "Strength",
       "startTimestamp": 1788277848,
       "endTimestamp": 1788280411,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 95,
       "calories": 209
     },
@@ -1370,8 +1345,7 @@
       "name": "Legday v2",
       "startTimestamp": 1787634342,
       "endTimestamp": 1787635640,
-      "distanceKm": null,
-      "paceSecPerKm": null,
+      "distanceKm": 0,
       "avgHr": 89,
       "calories": 108
     }
