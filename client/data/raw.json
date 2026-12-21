@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:10:31.476Z",
+  "generatedAt": "2026-12-21T05:10:33.596Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-21",
+      "comment": "Maintaining",
+      "short": 105,
+      "long": 106,
+      "ratio": 0.99
+    },
+    {
       "date": "2026-12-20",
       "comment": "Optimized",
-      "short": 105,
-      "long": 105,
-      "ratio": 1
+      "short": 123,
+      "long": 108,
+      "ratio": 1.13
     },
     {
       "date": "2026-12-19",
@@ -221,25 +228,29 @@
       "short": 95,
       "long": 97,
       "ratio": 0.97
-    },
-    {
-      "date": "2026-11-20",
-      "comment": "Performance",
-      "short": 72,
-      "long": 94,
-      "ratio": 0.76
     }
   ],
   "activities": [
+    {
+      "labelId": "482588923082604745",
+      "sportType": 102,
+      "name": "Scuol Trail Run",
+      "startTimestamp": 1797778224,
+      "endTimestamp": 1797783143,
+      "avgHr": 133,
+      "calories": 626,
+      "distanceKm": 5.93,
+      "paceSecPerKm": 821
+    },
     {
       "labelId": "482514012135784451",
       "sportType": 100,
       "name": "Lucerne Run",
       "startTimestamp": 1797504137,
       "endTimestamp": 1797504749,
-      "distanceKm": 1.67,
       "avgHr": 155,
       "calories": 131,
+      "distanceKm": 1.67,
       "paceSecPerKm": 366
     },
     {
@@ -248,9 +259,9 @@
       "name": "Threshold 5×1000 m",
       "startTimestamp": 1797502207,
       "endTimestamp": 1797503999,
-      "distanceKm": 5.55,
       "avgHr": 157,
       "calories": 355,
+      "distanceKm": 5.55,
       "paceSecPerKm": 322
     },
     {
@@ -259,9 +270,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1797500990,
       "endTimestamp": 1797502129,
-      "distanceKm": 2.61,
       "avgHr": 144,
       "calories": 206,
+      "distanceKm": 2.61,
       "paceSecPerKm": 422
     },
     {
@@ -270,9 +281,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796814494,
       "endTimestamp": 1796815384,
-      "distanceKm": 1.84,
       "avgHr": 141,
       "calories": 121,
+      "distanceKm": 1.84,
       "paceSecPerKm": 349
     },
     {
@@ -281,9 +292,9 @@
       "name": "Threshold 6×800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
-      "distanceKm": 5.19,
       "avgHr": 155,
       "calories": 393,
+      "distanceKm": 5.19,
       "paceSecPerKm": 346
     },
     {
@@ -292,9 +303,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3,
       "avgHr": 139,
       "calories": 211,
+      "distanceKm": 3,
       "paceSecPerKm": 381
     },
     {
@@ -303,9 +314,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1796725836,
       "endTimestamp": 1796729168,
-      "distanceKm": 9.01,
       "avgHr": 150,
       "calories": 686,
+      "distanceKm": 9.01,
       "paceSecPerKm": 366
     },
     {
@@ -314,9 +325,9 @@
       "name": "Long run 16 km",
       "startTimestamp": 1796552068,
       "endTimestamp": 1796558022,
-      "distanceKm": 16.13,
       "avgHr": 156,
       "calories": 1299,
+      "distanceKm": 16.13,
       "paceSecPerKm": 362
     },
     {
@@ -325,9 +336,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1796403491,
       "endTimestamp": 1796406438,
-      "distanceKm": 8.5,
       "avgHr": 151,
       "calories": 606,
+      "distanceKm": 8.5,
       "paceSecPerKm": 338
     },
     {
@@ -336,9 +347,9 @@
       "name": "Easy run 9 km",
       "startTimestamp": 1796193827,
       "endTimestamp": 1796197132,
-      "distanceKm": 9.05,
       "avgHr": 150,
       "calories": 682,
+      "distanceKm": 9.05,
       "paceSecPerKm": 360
     },
     {
@@ -347,9 +358,9 @@
       "name": "Long run 15 km",
       "startTimestamp": 1795940500,
       "endTimestamp": 1795945758,
-      "distanceKm": 15.01,
       "avgHr": 155,
       "calories": 1137,
+      "distanceKm": 15.01,
       "paceSecPerKm": 347
     },
     {
@@ -358,9 +369,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1795710975,
       "endTimestamp": 1795713823,
-      "distanceKm": 8.03,
       "avgHr": 148,
       "calories": 573,
+      "distanceKm": 8.03,
       "paceSecPerKm": 350
     },
     {
@@ -369,9 +380,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1795531231,
       "endTimestamp": 1795534678,
-      "distanceKm": 10.01,
       "avgHr": 156,
       "calories": 759,
+      "distanceKm": 10.01,
       "paceSecPerKm": 342
     },
     {
@@ -380,9 +391,9 @@
       "name": "Easy run 9 km (+ optional strides)",
       "startTimestamp": 1794982270,
       "endTimestamp": 1794983070,
-      "distanceKm": 2.29,
       "avgHr": 151,
       "calories": 169,
+      "distanceKm": 2.29,
       "paceSecPerKm": 350
     },
     {
@@ -391,9 +402,9 @@
       "name": "Long run 14 km",
       "startTimestamp": 1794737767,
       "endTimestamp": 1794743032,
-      "distanceKm": 14.01,
       "avgHr": 153,
       "calories": 1081,
+      "distanceKm": 14.01,
       "paceSecPerKm": 358
     },
     {
@@ -402,9 +413,9 @@
       "name": "Easy run 8 km",
       "startTimestamp": 1794585758,
       "endTimestamp": 1794588543,
-      "distanceKm": 8.27,
       "avgHr": 151,
       "calories": 595,
+      "distanceKm": 8.27,
       "paceSecPerKm": 335
     },
     {
@@ -413,9 +424,9 @@
       "name": "Easy run 8 km",
       "startTimestamp": 1794377240,
       "endTimestamp": 1794380233,
-      "distanceKm": 8.02,
       "avgHr": 152,
       "calories": 636,
+      "distanceKm": 8.02,
       "paceSecPerKm": 367
     },
     {
@@ -424,9 +435,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1794143101,
       "endTimestamp": 1794147793,
-      "distanceKm": 13.01,
       "avgHr": 155,
       "calories": 1027,
+      "distanceKm": 13.01,
       "paceSecPerKm": 355
     },
     {
@@ -435,9 +446,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1793861991,
       "endTimestamp": 1793862602,
-      "distanceKm": 1.73,
       "avgHr": 160,
       "calories": 142,
+      "distanceKm": 1.73,
       "paceSecPerKm": 348
     },
     {
@@ -446,9 +457,9 @@
       "name": "Threshold 5×1000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
-      "distanceKm": 5.74,
       "avgHr": 152,
       "calories": 415,
+      "distanceKm": 5.74,
       "paceSecPerKm": 341
     },
     {
@@ -457,9 +468,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1793772820,
       "endTimestamp": 1793775095,
-      "distanceKm": 6.14,
       "avgHr": 152,
       "calories": 466,
+      "distanceKm": 6.14,
       "paceSecPerKm": 356
     },
     {
@@ -468,9 +479,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1792920006,
       "endTimestamp": 1792925891,
-      "distanceKm": 21.31,
       "avgHr": 179,
       "calories": 1616,
+      "distanceKm": 21.31,
       "paceSecPerKm": 276
     },
     {
@@ -479,9 +490,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1792918049,
       "endTimestamp": 1792919067,
-      "distanceKm": 1.7,
       "avgHr": 148,
       "calories": 132,
+      "distanceKm": 1.7,
       "paceSecPerKm": 382
     },
     {
@@ -490,9 +501,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1792831922,
       "endTimestamp": 1792834623,
-      "distanceKm": 5.88,
       "avgHr": 150,
       "calories": 478,
+      "distanceKm": 5.88,
       "paceSecPerKm": 389
     },
     {
@@ -501,9 +512,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1792661532,
       "endTimestamp": 1792663463,
-      "distanceKm": 6.25,
       "avgHr": 162,
       "calories": 451,
+      "distanceKm": 6.25,
       "paceSecPerKm": 306
     },
     {
@@ -512,9 +523,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1792560732,
       "endTimestamp": 1792562587,
-      "distanceKm": 5.17,
       "avgHr": 155,
       "calories": 391,
+      "distanceKm": 5.17,
       "paceSecPerKm": 346
     },
     {
@@ -523,9 +534,9 @@
       "name": "Bern Run",
       "startTimestamp": 1792474579,
       "endTimestamp": 1792474781,
-      "distanceKm": 0.558,
       "avgHr": 157,
       "calories": 45,
+      "distanceKm": 0.558,
       "paceSecPerKm": 363
     },
     {
@@ -534,9 +545,9 @@
       "name": "Bern Run",
       "startTimestamp": 1792472315,
       "endTimestamp": 1792474537,
-      "distanceKm": 6.02,
       "avgHr": 151,
       "calories": 468,
+      "distanceKm": 6.02,
       "paceSecPerKm": 369
     },
     {
@@ -545,9 +556,9 @@
       "name": "Schwyz Run",
       "startTimestamp": 1792317019,
       "endTimestamp": 1792317871,
-      "distanceKm": 2.77,
       "avgHr": 154,
       "calories": 166,
+      "distanceKm": 2.77,
       "paceSecPerKm": 278
     },
     {
@@ -556,9 +567,9 @@
       "name": "Schwyz Run",
       "startTimestamp": 1792314259,
       "endTimestamp": 1792314979,
-      "distanceKm": 1.07,
       "avgHr": 127,
       "calories": 106,
+      "distanceKm": 1.07,
       "paceSecPerKm": 628
     },
     {
@@ -567,9 +578,9 @@
       "name": "Longrun",
       "startTimestamp": 1792220627,
       "endTimestamp": 1792225142,
-      "distanceKm": 14.02,
       "avgHr": 160,
       "calories": 1034,
+      "distanceKm": 14.02,
       "paceSecPerKm": 320
     },
     {
@@ -578,9 +589,9 @@
       "name": "Nottwil Run",
       "startTimestamp": 1792145584,
       "endTimestamp": 1792147583,
-      "distanceKm": 5.76,
       "avgHr": 153,
       "calories": 428,
+      "distanceKm": 5.76,
       "paceSecPerKm": 347
     },
     {
@@ -589,9 +600,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1792058243,
       "endTimestamp": 1792060939,
-      "distanceKm": 7.83,
       "avgHr": 156,
       "calories": 597,
+      "distanceKm": 7.83,
       "paceSecPerKm": 344
     },
     {
@@ -600,9 +611,9 @@
       "name": "Half-Marathon pace intervals",
       "startTimestamp": 1791958141,
       "endTimestamp": 1791960281,
-      "distanceKm": 7.21,
       "avgHr": 164,
       "calories": 513,
+      "distanceKm": 7.21,
       "paceSecPerKm": 297
     },
     {
@@ -611,9 +622,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1791957357,
       "endTimestamp": 1791957889,
-      "distanceKm": 1.32,
       "avgHr": 143,
       "calories": 97,
+      "distanceKm": 1.32,
       "paceSecPerKm": 394
     },
     {
@@ -622,20 +633,20 @@
       "name": "Aerobic run",
       "startTimestamp": 1791875099,
       "endTimestamp": 1791878032,
-      "distanceKm": 8.16,
       "avgHr": 153,
       "calories": 617,
+      "distanceKm": 8.16,
       "paceSecPerKm": 353
     },
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (cour se)",
+      "name": "Long run 10 easy + 10 race effort (course)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
-      "distanceKm": 20.01,
       "avgHr": 164,
       "calories": 1546,
+      "distanceKm": 20.01,
       "paceSecPerKm": 322
     },
     {
@@ -644,9 +655,9 @@
       "name": "Strides",
       "startTimestamp": 1791539561,
       "endTimestamp": 1791541804,
-      "distanceKm": 6.35,
       "avgHr": 155,
       "calories": 491,
+      "distanceKm": 6.35,
       "paceSecPerKm": 353
     },
     {
@@ -655,9 +666,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1791437279,
       "endTimestamp": 1791439892,
-      "distanceKm": 7.23,
       "avgHr": 152,
       "calories": 540,
+      "distanceKm": 7.23,
       "paceSecPerKm": 353
     },
     {
@@ -666,9 +677,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1791353638,
       "endTimestamp": 1791353949,
-      "distanceKm": 0.84,
       "avgHr": 144,
       "calories": 60,
+      "distanceKm": 0.84,
       "paceSecPerKm": 370
     },
     {
@@ -677,9 +688,9 @@
       "name": "Threshold 4x1600 m (track)",
       "startTimestamp": 1791351219,
       "endTimestamp": 1791353436,
-      "distanceKm": 7.62,
       "avgHr": 170,
       "calories": 565,
+      "distanceKm": 7.62,
       "paceSecPerKm": 291
     },
     {
@@ -688,9 +699,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1791350348,
       "endTimestamp": 1791351072,
-      "distanceKm": 1.62,
       "avgHr": 145,
       "calories": 133,
+      "distanceKm": 1.62,
       "paceSecPerKm": 429
     },
     {
@@ -699,9 +710,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1791273846,
       "endTimestamp": 1791276711,
-      "distanceKm": 8.12,
       "avgHr": 154,
       "calories": 621,
+      "distanceKm": 8.12,
       "paceSecPerKm": 352
     },
     {
@@ -710,9 +721,9 @@
       "name": "Turin Run",
       "startTimestamp": 1791089991,
       "endTimestamp": 1791095328,
-      "distanceKm": 17.51,
       "avgHr": 166,
       "calories": 1304,
+      "distanceKm": 17.51,
       "paceSecPerKm": 304
     },
     {
@@ -721,9 +732,9 @@
       "name": "Turin Run",
       "startTimestamp": 1790919425,
       "endTimestamp": 1790922681,
-      "distanceKm": 9.21,
       "avgHr": 151,
       "calories": 676,
+      "distanceKm": 9.21,
       "paceSecPerKm": 346
     },
     {
@@ -732,9 +743,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790744551,
       "endTimestamp": 1790746971,
-      "distanceKm": 6.68,
       "avgHr": 144,
       "calories": 473,
+      "distanceKm": 6.68,
       "paceSecPerKm": 362
     },
     {
@@ -743,9 +754,9 @@
       "name": "Half-Marathon pace intervals",
       "startTimestamp": 1790669458,
       "endTimestamp": 1790673003,
-      "distanceKm": 11.21,
       "avgHr": 170,
       "calories": 839,
+      "distanceKm": 11.21,
       "paceSecPerKm": 316
     },
     {
@@ -754,9 +765,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790668539,
       "endTimestamp": 1790669290,
-      "distanceKm": 1.68,
       "avgHr": 150,
       "calories": 155,
+      "distanceKm": 1.68,
       "paceSecPerKm": 447
     },
     {
@@ -765,9 +776,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790498766,
       "endTimestamp": 1790501527,
-      "distanceKm": 7.72,
       "avgHr": 147,
       "calories": 552,
+      "distanceKm": 7.72,
       "paceSecPerKm": 357
     },
     {
@@ -776,9 +787,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790410740,
       "endTimestamp": 1790415184,
-      "distanceKm": 12.4,
       "avgHr": 159,
       "calories": 989,
+      "distanceKm": 12.4,
       "paceSecPerKm": 351
     },
     {
@@ -787,9 +798,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790065104,
       "endTimestamp": 1790065257,
-      "distanceKm": 0.448,
       "avgHr": 148,
       "calories": 30,
+      "distanceKm": 0.448,
       "paceSecPerKm": 341
     },
     {
@@ -798,9 +809,9 @@
       "name": "8x 1k",
       "startTimestamp": 1790062994,
       "endTimestamp": 1790064997,
-      "distanceKm": 6.55,
       "avgHr": 166,
       "calories": 477,
+      "distanceKm": 6.55,
       "paceSecPerKm": 306
     },
     {
@@ -809,9 +820,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790062044,
       "endTimestamp": 1790062951,
-      "distanceKm": 2.02,
       "avgHr": 147,
       "calories": 174,
+      "distanceKm": 2.02,
       "paceSecPerKm": 429
     },
     {
@@ -820,9 +831,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790002655,
       "endTimestamp": 1790004180,
-      "distanceKm": 4.44,
       "avgHr": 146,
       "calories": 299,
+      "distanceKm": 4.44,
       "paceSecPerKm": 338
     },
     {
@@ -831,9 +842,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1789621517,
       "endTimestamp": 1789624412,
-      "distanceKm": 8.01,
       "avgHr": 147,
       "calories": 570,
+      "distanceKm": 8.01,
       "paceSecPerKm": 352
     },
     {
@@ -842,9 +853,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1789540304,
       "endTimestamp": 1789540608,
-      "distanceKm": 0.88,
       "avgHr": 148,
       "calories": 60,
+      "distanceKm": 0.88,
       "paceSecPerKm": 345
     },
     {
@@ -853,9 +864,9 @@
       "name": "Threshold intervals",
       "startTimestamp": 1789536160,
       "endTimestamp": 1789540100,
-      "distanceKm": 13.01,
       "avgHr": 167,
       "calories": 899,
+      "distanceKm": 13.01,
       "paceSecPerKm": 302
     },
     {
@@ -864,9 +875,9 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1789535437,
       "endTimestamp": 1789536091,
-      "distanceKm": 1.34,
       "avgHr": 136,
       "calories": 110,
+      "distanceKm": 1.34,
       "paceSecPerKm": 466
     },
     {
@@ -875,9 +886,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1789451635,
       "endTimestamp": 1789455223,
-      "distanceKm": 10.01,
       "avgHr": 151,
       "calories": 726,
+      "distanceKm": 10.01,
       "paceSecPerKm": 351
     },
     {
@@ -886,9 +897,9 @@
       "name": "Progression longrun",
       "startTimestamp": 1789286366,
       "endTimestamp": 1789292068,
-      "distanceKm": 18.03,
       "avgHr": 167,
       "calories": 1356,
+      "distanceKm": 18.03,
       "paceSecPerKm": 310
     },
     {
@@ -897,9 +908,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1789203074,
       "endTimestamp": 1789205451,
-      "distanceKm": 6.5,
       "avgHr": 154,
       "calories": 487,
+      "distanceKm": 6.5,
       "paceSecPerKm": 352
     },
     {
@@ -908,9 +919,9 @@
       "name": "Locarno Run",
       "startTimestamp": 1789112698,
       "endTimestamp": 1789113088,
-      "distanceKm": 1.01,
       "avgHr": 144,
       "calories": 75,
+      "distanceKm": 1.01,
       "paceSecPerKm": 387
     },
     {
@@ -919,9 +930,9 @@
       "name": "Strides",
       "startTimestamp": 1789108703,
       "endTimestamp": 1789112565,
-      "distanceKm": 9.53,
       "avgHr": 151,
       "calories": 658,
+      "distanceKm": 9.53,
       "paceSecPerKm": 345
     },
     {
@@ -930,9 +941,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1789020303,
       "endTimestamp": 1789023166,
-      "distanceKm": 8.01,
       "avgHr": 152,
       "calories": 582,
+      "distanceKm": 8.01,
       "paceSecPerKm": 348
     },
     {
@@ -941,9 +952,9 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1,
       "avgHr": 148,
       "calories": 75,
+      "distanceKm": 1,
       "paceSecPerKm": 372
     },
     {
@@ -952,9 +963,9 @@
       "name": "Half-Marathon pace intervals",
       "startTimestamp": 1788943340,
       "endTimestamp": 1788947169,
-      "distanceKm": 12.42,
       "avgHr": 168,
       "calories": 861,
+      "distanceKm": 12.42,
       "paceSecPerKm": 307
     },
     {
@@ -963,9 +974,9 @@
       "name": "Locarno Run",
       "startTimestamp": 1788942328,
       "endTimestamp": 1788943282,
-      "distanceKm": 1.52,
       "avgHr": 133,
       "calories": 112,
+      "distanceKm": 1.52,
       "paceSecPerKm": 495
     },
     {
@@ -974,9 +985,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1788857763,
       "endTimestamp": 1788863342,
-      "distanceKm": 10.01,
       "avgHr": 145,
       "calories": 754,
+      "distanceKm": 10.01,
       "paceSecPerKm": 390
     },
     {
@@ -985,9 +996,9 @@
       "name": "Sarnen Run",
       "startTimestamp": 1788681608,
       "endTimestamp": 1788684224,
-      "distanceKm": 10.07,
       "avgHr": 188,
       "calories": 752,
+      "distanceKm": 10.07,
       "paceSecPerKm": 260
     },
     {
@@ -996,9 +1007,9 @@
       "name": "Sarnen Run",
       "startTimestamp": 1788679512,
       "endTimestamp": 1788680794,
-      "distanceKm": 2.49,
       "avgHr": 154,
       "calories": 201,
+      "distanceKm": 2.49,
       "paceSecPerKm": 385
     },
     {
@@ -1007,9 +1018,9 @@
       "name": "Schwyz Run",
       "startTimestamp": 1788592561,
       "endTimestamp": 1788594373,
-      "distanceKm": 4.94,
       "avgHr": 152,
       "calories": 397,
+      "distanceKm": 4.94,
       "paceSecPerKm": 367
     },
     {
@@ -1018,9 +1029,9 @@
       "name": "Strides",
       "startTimestamp": 1788410387,
       "endTimestamp": 1788414733,
-      "distanceKm": 12.04,
       "avgHr": 150,
       "calories": 900,
+      "distanceKm": 12.04,
       "paceSecPerKm": 348
     },
     {
@@ -1029,9 +1040,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1788323650,
       "endTimestamp": 1788326394,
-      "distanceKm": 7.71,
       "avgHr": 155,
       "calories": 621,
+      "distanceKm": 7.71,
       "paceSecPerKm": 356
     },
     {
@@ -1040,9 +1051,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1788242874,
       "endTimestamp": 1788243507,
-      "distanceKm": 1.79,
       "avgHr": 159,
       "calories": 148,
+      "distanceKm": 1.79,
       "paceSecPerKm": 353
     },
     {
@@ -1051,9 +1062,9 @@
       "name": "Threshold intervals",
       "startTimestamp": 1788238695,
       "endTimestamp": 1788242647,
-      "distanceKm": 13.02,
       "avgHr": 161,
       "calories": 946,
+      "distanceKm": 13.02,
       "paceSecPerKm": 303
     },
     {
@@ -1062,9 +1073,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1788237563,
       "endTimestamp": 1788238659,
-      "distanceKm": 2.4,
       "avgHr": 146,
       "calories": 215,
+      "distanceKm": 2.4,
       "paceSecPerKm": 438
     },
     {
@@ -1073,9 +1084,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1788150723,
       "endTimestamp": 1788154178,
-      "distanceKm": 10.01,
       "avgHr": 152,
       "calories": 755,
+      "distanceKm": 10.01,
       "paceSecPerKm": 345
     },
     {
@@ -1084,9 +1095,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1787989763,
       "endTimestamp": 1787995312,
-      "distanceKm": 15.01,
       "avgHr": 152,
       "calories": 1160,
+      "distanceKm": 15.01,
       "paceSecPerKm": 354
     },
     {
@@ -1095,9 +1106,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1787844927,
       "endTimestamp": 1787847373,
-      "distanceKm": 6.19,
       "avgHr": 144,
       "calories": 491,
+      "distanceKm": 6.19,
       "paceSecPerKm": 395
     },
     {
@@ -1106,9 +1117,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787767771,
       "endTimestamp": 1787768569,
-      "distanceKm": 2.28,
       "avgHr": 153,
       "calories": 175,
+      "distanceKm": 2.28,
       "paceSecPerKm": 349
     },
     {
@@ -1117,9 +1128,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787767111,
       "endTimestamp": 1787767235,
-      "distanceKm": 0.175,
       "avgHr": 121,
       "calories": 18,
+      "distanceKm": 0.175,
       "paceSecPerKm": 709
     },
     {
@@ -1128,9 +1139,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787765175,
       "endTimestamp": 1787767085,
-      "distanceKm": 4.7,
       "avgHr": 153,
       "calories": 377,
+      "distanceKm": 4.7,
       "paceSecPerKm": 358
     },
     {
@@ -1139,9 +1150,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787764063,
       "endTimestamp": 1787764539,
-      "distanceKm": 1.33,
       "avgHr": 149,
       "calories": 98,
+      "distanceKm": 1.33,
       "paceSecPerKm": 357
     },
     {
@@ -1150,9 +1161,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787762104,
       "endTimestamp": 1787763530,
-      "distanceKm": 3.81,
       "avgHr": 152,
       "calories": 273,
+      "distanceKm": 3.81,
       "paceSecPerKm": 328
     },
     {
@@ -1161,9 +1172,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1787671586,
       "endTimestamp": 1787674537,
-      "distanceKm": 8.01,
       "avgHr": 151,
       "calories": 621,
+      "distanceKm": 8.01,
       "paceSecPerKm": 358
     },
     {
@@ -1172,9 +1183,9 @@
       "name": "Aerobic run",
       "startTimestamp": 1787671452,
       "endTimestamp": 1787671534,
-      "distanceKm": 0.233,
       "avgHr": 117,
       "calories": 13,
+      "distanceKm": 0.233,
       "paceSecPerKm": 349
     },
     {
@@ -1183,9 +1194,9 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787480366,
       "endTimestamp": 1787480846,
-      "distanceKm": 1.24,
       "avgHr": 158,
       "calories": 111,
+      "distanceKm": 1.24,
       "paceSecPerKm": 387
     },
     {
@@ -1194,10 +1205,19 @@
       "name": "Progression Longrun",
       "startTimestamp": 1787475537,
       "endTimestamp": 1787480275,
-      "distanceKm": 15.02,
       "avgHr": 166,
       "calories": 1175,
+      "distanceKm": 15.02,
       "paceSecPerKm": 313
+    },
+    {
+      "labelId": "482589568395149411",
+      "sportType": 402,
+      "name": "Strength",
+      "startTimestamp": 1797784626,
+      "endTimestamp": 1797786194,
+      "avgHr": 91,
+      "calories": 162
     },
     {
       "labelId": "482519445275705546",
@@ -1205,7 +1225,6 @@
       "name": "Calf Prehab",
       "startTimestamp": 1797523996,
       "endTimestamp": 1797524923,
-      "distanceKm": 0,
       "avgHr": 100,
       "calories": 77
     },
@@ -1215,7 +1234,6 @@
       "name": "Legday v2",
       "startTimestamp": 1797522054,
       "endTimestamp": 1797523698,
-      "distanceKm": 0,
       "avgHr": 115,
       "calories": 86
     },
@@ -1225,7 +1243,6 @@
       "name": "Core",
       "startTimestamp": 1797428126,
       "endTimestamp": 1797429157,
-      "distanceKm": 0,
       "avgHr": 96,
       "calories": 106
     },
@@ -1235,7 +1252,6 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1797426257,
       "endTimestamp": 1797428021,
-      "distanceKm": 0,
       "avgHr": 84,
       "calories": 78
     },
@@ -1245,7 +1261,6 @@
       "name": "Strength",
       "startTimestamp": 1797162463,
       "endTimestamp": 1797166369,
-      "distanceKm": 0,
       "avgHr": 62,
       "calories": 282
     },
@@ -1255,7 +1270,6 @@
       "name": "Strength",
       "startTimestamp": 1796661766,
       "endTimestamp": 1796662489,
-      "distanceKm": 0,
       "avgHr": 84,
       "calories": 82
     },
@@ -1265,7 +1279,6 @@
       "name": "Core",
       "startTimestamp": 1794849481,
       "endTimestamp": 1794850548,
-      "distanceKm": 0,
       "avgHr": 79,
       "calories": 100
     },
@@ -1275,7 +1288,6 @@
       "name": "Core",
       "startTimestamp": 1794503372,
       "endTimestamp": 1794504383,
-      "distanceKm": 0,
       "avgHr": 97,
       "calories": 107
     },
@@ -1285,7 +1297,6 @@
       "name": "Jeff Nippard Upper",
       "startTimestamp": 1794501299,
       "endTimestamp": 1794503255,
-      "distanceKm": 0,
       "avgHr": 90,
       "calories": 102
     },
@@ -1295,7 +1306,6 @@
       "name": "Calf Prehab",
       "startTimestamp": 1794325893,
       "endTimestamp": 1794326795,
-      "distanceKm": 0,
       "avgHr": 80,
       "calories": 69
     },
@@ -1305,7 +1315,6 @@
       "name": "Legday v2",
       "startTimestamp": 1794324402,
       "endTimestamp": 1794325662,
-      "distanceKm": 0,
       "avgHr": 96,
       "calories": 60
     },
@@ -1315,7 +1324,6 @@
       "name": "Core",
       "startTimestamp": 1794243279,
       "endTimestamp": 1794244319,
-      "distanceKm": 0,
       "avgHr": 88,
       "calories": 110
     },
@@ -1325,7 +1333,6 @@
       "name": "Strength",
       "startTimestamp": 1789659529,
       "endTimestamp": 1789661174,
-      "distanceKm": 0,
       "avgHr": 81,
       "calories": 187
     },
@@ -1335,7 +1342,6 @@
       "name": "Strength",
       "startTimestamp": 1788277848,
       "endTimestamp": 1788280411,
-      "distanceKm": 0,
       "avgHr": 95,
       "calories": 209
     },
@@ -1345,7 +1351,6 @@
       "name": "Legday v2",
       "startTimestamp": 1787634342,
       "endTimestamp": 1787635640,
-      "distanceKm": 0,
       "avgHr": 89,
       "calories": 108
     }
