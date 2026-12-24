@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:10:27.710Z",
+  "generatedAt": "2026-12-24T05:10:36.101Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "comment": "Maintaining",
       "short": 97,
-      "long": 104,
-      "ratio": 0.93
+      "long": 105,
+      "ratio": 0.92
+    },
+    {
+      "date": "2026-12-23",
+      "comment": "Optimized",
+      "short": 114,
+      "long": 107,
+      "ratio": 1.06
     },
     {
       "date": "2026-12-22",
@@ -221,13 +228,6 @@
       "short": 78,
       "long": 93,
       "ratio": 0.83
-    },
-    {
-      "date": "2026-11-23",
-      "comment": "Performance",
-      "short": 70,
-      "long": 93,
-      "ratio": 0.75
     }
   ],
   "activities": [
@@ -237,7 +237,7 @@
       "name": "Lucerne Run",
       "startTimestamp": 1797934318,
       "endTimestamp": 1797934526,
-      "distanceKm": 0.566,
+      "distanceKm": 0.57,
       "paceSecPerKm": 366,
       "avgHr": 143,
       "calories": 40
@@ -567,7 +567,7 @@
       "name": "Bern Run",
       "startTimestamp": 1792474579,
       "endTimestamp": 1792474781,
-      "distanceKm": 0.558,
+      "distanceKm": 0.56,
       "paceSecPerKm": 363,
       "avgHr": 157,
       "calories": 45
@@ -674,7 +674,7 @@
     {
       "labelId": "480935295978603100",
       "sportType": 100,
-      "name": "Long run 10 easy + 10 race effort (cour se)",
+      "name": "Long run 10 easy + 10 race effort (course)",
       "startTimestamp": 1791616329,
       "endTimestamp": 1791622959,
       "distanceKm": 20.01,
@@ -831,7 +831,7 @@
       "name": "Lucerne Run",
       "startTimestamp": 1790065104,
       "endTimestamp": 1790065257,
-      "distanceKm": 0.448,
+      "distanceKm": 0.45,
       "paceSecPerKm": 341,
       "avgHr": 148,
       "calories": 30
@@ -1161,7 +1161,7 @@
       "name": "Lucerne Run",
       "startTimestamp": 1787767111,
       "endTimestamp": 1787767235,
-      "distanceKm": 0.175,
+      "distanceKm": 0.18,
       "paceSecPerKm": 709,
       "avgHr": 121,
       "calories": 18
@@ -1198,28 +1198,6 @@
       "paceSecPerKm": 328,
       "avgHr": 152,
       "calories": 273
-    },
-    {
-      "labelId": "479875998129619247",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1787671586,
-      "endTimestamp": 1787674537,
-      "distanceKm": 8.01,
-      "paceSecPerKm": 358,
-      "avgHr": 151,
-      "calories": 621
-    },
-    {
-      "labelId": "479874429124378625",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1787671452,
-      "endTimestamp": 1787671534,
-      "distanceKm": 0.233,
-      "paceSecPerKm": 349,
-      "avgHr": 117,
-      "calories": 13
     },
     {
       "labelId": "482634613743714704",
@@ -1407,17 +1385,6 @@
       "paceSecPerKm": null,
       "avgHr": 95,
       "calories": 209
-    },
-    {
-      "labelId": "479864791754637314",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1787634342,
-      "endTimestamp": 1787635640,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 89,
-      "calories": 108
     }
   ]
 }
