@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:10:40Z",
+  "generatedAt": "2026-12-30T05:09:00.528Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
+      "date": "2026-12-30",
+      "comment": "Maintaining",
+      "short": 90,
+      "long": 102,
+      "ratio": 0.88
+    },
+    {
       "date": "2026-12-29",
-      "comment": "Performance",
-      "short": 79,
-      "long": 100,
-      "ratio": 0.79
+      "comment": "Optimized",
+      "short": 105,
+      "long": 104,
+      "ratio": 1
     },
     {
       "date": "2026-12-28",
@@ -221,13 +228,6 @@
       "short": 92,
       "long": 95,
       "ratio": 0.96
-    },
-    {
-      "date": "2026-11-29",
-      "comment": "Optimized",
-      "short": 96,
-      "long": 96,
-      "ratio": 1.0
     }
   ],
   "activities": [
@@ -256,7 +256,7 @@
     {
       "labelId": "482629944308957485",
       "sportType": 103,
-      "name": "Threshold 5\u00d71200 m",
+      "name": "Threshold 5×1200 m",
       "startTimestamp": 1797932589,
       "endTimestamp": 1797934189,
       "distanceKm": 4.98,
@@ -300,7 +300,7 @@
     {
       "labelId": "482513801950822500",
       "sportType": 103,
-      "name": "Threshold 5\u00d71000 m",
+      "name": "Threshold 5×1000 m",
       "startTimestamp": 1797502207,
       "endTimestamp": 1797503999,
       "distanceKm": 5.55,
@@ -333,7 +333,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6\u00d7800 m",
+      "name": "Threshold 6×800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -347,7 +347,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3.0,
+      "distanceKm": 3,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -498,7 +498,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5\u00d71000 m",
+      "name": "Threshold 5×1000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -996,7 +996,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1.0,
+      "distanceKm": 1,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1121,204 +1121,6 @@
       "paceSecPerKm": 438,
       "avgHr": 146,
       "calories": 215
-    },
-    {
-      "labelId": "480003987618168832",
-      "sportType": 100,
-      "name": "Aerobic run",
-      "startTimestamp": 1788150723,
-      "endTimestamp": 1788154178,
-      "distanceKm": 10.01,
-      "paceSecPerKm": 345,
-      "avgHr": 152,
-      "calories": 755
-    },
-    {
-      "labelId": "482634613743714704",
-      "sportType": 402,
-      "name": "Calf Prehab",
-      "startTimestamp": 1797952961,
-      "endTimestamp": 1797954261,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 88,
-      "calories": 92
-    },
-    {
-      "labelId": "482634313370730697",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1797950807,
-      "endTimestamp": 1797952803,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 92,
-      "calories": 88
-    },
-    {
-      "labelId": "482589568395149411",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1797784626,
-      "endTimestamp": 1797786194,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 91,
-      "calories": 162
-    },
-    {
-      "labelId": "482519445275705546",
-      "sportType": 402,
-      "name": "Calf Prehab",
-      "startTimestamp": 1797523996,
-      "endTimestamp": 1797524923,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 100,
-      "calories": 77
-    },
-    {
-      "labelId": "482519096846483657",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1797522054,
-      "endTimestamp": 1797523698,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 115,
-      "calories": 86
-    },
-    {
-      "labelId": "482493719763779684",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1797428126,
-      "endTimestamp": 1797429157,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 96,
-      "calories": 106
-    },
-    {
-      "labelId": "482493086518247529",
-      "sportType": 402,
-      "name": "Jeff Nippard Upper",
-      "startTimestamp": 1797426257,
-      "endTimestamp": 1797428021,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 84,
-      "calories": 78
-    },
-    {
-      "labelId": "482423557440176233",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1797162463,
-      "endTimestamp": 1797166369,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 62,
-      "calories": 282
-    },
-    {
-      "labelId": "482288344621941036",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1796661766,
-      "endTimestamp": 1796662489,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 84,
-      "calories": 82
-    },
-    {
-      "labelId": "481801535313969252",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794849481,
-      "endTimestamp": 1794850548,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 79,
-      "calories": 100
-    },
-    {
-      "labelId": "481708633829179493",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794503372,
-      "endTimestamp": 1794504383,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 97,
-      "calories": 107
-    },
-    {
-      "labelId": "481708302313488484",
-      "sportType": 402,
-      "name": "Jeff Nippard Upper",
-      "startTimestamp": 1794501299,
-      "endTimestamp": 1794503255,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 90,
-      "calories": 102
-    },
-    {
-      "labelId": "481661529312231823",
-      "sportType": 402,
-      "name": "Calf Prehab",
-      "startTimestamp": 1794325893,
-      "endTimestamp": 1794326795,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 80,
-      "calories": 69
-    },
-    {
-      "labelId": "481660631932502016",
-      "sportType": 402,
-      "name": "Legday v2",
-      "startTimestamp": 1794324402,
-      "endTimestamp": 1794325662,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 96,
-      "calories": 60
-    },
-    {
-      "labelId": "481638844907684046",
-      "sportType": 402,
-      "name": "Core",
-      "startTimestamp": 1794243279,
-      "endTimestamp": 1794244319,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 88,
-      "calories": 110
-    },
-    {
-      "labelId": "480412243316473956",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1789659529,
-      "endTimestamp": 1789661174,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 81,
-      "calories": 187
-    },
-    {
-      "labelId": "480037332668416103",
-      "sportType": 402,
-      "name": "Strength",
-      "startTimestamp": 1788277848,
-      "endTimestamp": 1788280411,
-      "distanceKm": null,
-      "paceSecPerKm": null,
-      "avgHr": 95,
-      "calories": 209
     }
   ]
 }
