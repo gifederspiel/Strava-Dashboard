@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:09:00.528Z",
+  "generatedAt": "2026-12-31T05:09:58Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,18 +13,25 @@
   },
   "load": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "comment": "Maintaining",
-      "short": 90,
+      "short": 89,
       "long": 102,
-      "ratio": 0.88
+      "ratio": 0.87
+    },
+    {
+      "date": "2026-12-30",
+      "comment": "Optimized",
+      "short": 104,
+      "long": 104,
+      "ratio": 1.0
     },
     {
       "date": "2026-12-29",
       "comment": "Optimized",
       "short": 105,
       "long": 104,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-12-28",
@@ -221,13 +228,6 @@
       "short": 109,
       "long": 98,
       "ratio": 1.11
-    },
-    {
-      "date": "2026-11-30",
-      "comment": "Maintaining",
-      "short": 92,
-      "long": 95,
-      "ratio": 0.96
     }
   ],
   "activities": [
@@ -256,7 +256,7 @@
     {
       "labelId": "482629944308957485",
       "sportType": 103,
-      "name": "Threshold 5×1200 m",
+      "name": "Threshold 5\u00d71200 m",
       "startTimestamp": 1797932589,
       "endTimestamp": 1797934189,
       "distanceKm": 4.98,
@@ -300,7 +300,7 @@
     {
       "labelId": "482513801950822500",
       "sportType": 103,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1797502207,
       "endTimestamp": 1797503999,
       "distanceKm": 5.55,
@@ -333,7 +333,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6×800 m",
+      "name": "Threshold 6\u00d7800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -347,7 +347,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3,
+      "distanceKm": 3.0,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -498,7 +498,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -996,7 +996,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1,
+      "distanceKm": 1.0,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1088,39 +1088,6 @@
       "paceSecPerKm": 356,
       "avgHr": 155,
       "calories": 621
-    },
-    {
-      "labelId": "480027965344743625",
-      "sportType": 100,
-      "name": "Lucerne Run",
-      "startTimestamp": 1788242874,
-      "endTimestamp": 1788243507,
-      "distanceKm": 1.79,
-      "paceSecPerKm": 353,
-      "avgHr": 159,
-      "calories": 148
-    },
-    {
-      "labelId": "480026867982696647",
-      "sportType": 100,
-      "name": "Threshold intervals",
-      "startTimestamp": 1788238695,
-      "endTimestamp": 1788242647,
-      "distanceKm": 13.02,
-      "paceSecPerKm": 303,
-      "avgHr": 161,
-      "calories": 946
-    },
-    {
-      "labelId": "480026670682636488",
-      "sportType": 100,
-      "name": "Lucerne Run",
-      "startTimestamp": 1788237563,
-      "endTimestamp": 1788238659,
-      "distanceKm": 2.4,
-      "paceSecPerKm": 438,
-      "avgHr": 146,
-      "calories": 215
     }
   ]
 }
