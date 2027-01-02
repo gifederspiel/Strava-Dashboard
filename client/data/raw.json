@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:10:07.842Z",
+  "generatedAt": "2027-01-02T05:09:52Z",
   "fitness": {
     "vo2max": 59,
     "runningLevel": 86,
@@ -13,11 +13,18 @@
   },
   "load": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "comment": "Maintaining",
-      "short": 98,
+      "short": 97,
       "long": 103,
-      "ratio": 0.95
+      "ratio": 0.94
+    },
+    {
+      "date": "2027-01-01",
+      "comment": "Optimized",
+      "short": 114,
+      "long": 106,
+      "ratio": 1.07
     },
     {
       "date": "2026-12-31",
@@ -31,14 +38,14 @@
       "comment": "Optimized",
       "short": 104,
       "long": 104,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-12-29",
       "comment": "Optimized",
       "short": 105,
       "long": 104,
-      "ratio": 1
+      "ratio": 1.0
     },
     {
       "date": "2026-12-28",
@@ -221,13 +228,6 @@
       "short": 107,
       "long": 98,
       "ratio": 1.09
-    },
-    {
-      "date": "2026-12-02",
-      "comment": "Optimized",
-      "short": 107,
-      "long": 98,
-      "ratio": 1.09
     }
   ],
   "activities": [
@@ -259,7 +259,7 @@
       "name": "Nottwil Run",
       "startTimestamp": 1798728556,
       "endTimestamp": 1798729257,
-      "distanceKm": 2,
+      "distanceKm": 2.0,
       "paceSecPerKm": 341,
       "avgHr": 152,
       "calories": 145
@@ -289,7 +289,7 @@
     {
       "labelId": "482629944308957485",
       "sportType": 103,
-      "name": "Threshold 5×1200 m",
+      "name": "Threshold 5\u00d71200 m",
       "startTimestamp": 1797932589,
       "endTimestamp": 1797934189,
       "distanceKm": 4.98,
@@ -333,7 +333,7 @@
     {
       "labelId": "482513801950822500",
       "sportType": 103,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1797502207,
       "endTimestamp": 1797503999,
       "distanceKm": 5.55,
@@ -366,7 +366,7 @@
     {
       "labelId": "482328494519386211",
       "sportType": 103,
-      "name": "Threshold 6×800 m",
+      "name": "Threshold 6\u00d7800 m",
       "startTimestamp": 1796812254,
       "endTimestamp": 1796814051,
       "distanceKm": 5.19,
@@ -380,7 +380,7 @@
       "name": "Risch-Rotkreuz Run",
       "startTimestamp": 1796811017,
       "endTimestamp": 1796812177,
-      "distanceKm": 3,
+      "distanceKm": 3.0,
       "paceSecPerKm": 381,
       "avgHr": 139,
       "calories": 211
@@ -531,7 +531,7 @@
     {
       "labelId": "481536365914259458",
       "sportType": 100,
-      "name": "Threshold 5×1000 m",
+      "name": "Threshold 5\u00d71000 m",
       "startTimestamp": 1793859724,
       "endTimestamp": 1793861761,
       "distanceKm": 5.74,
@@ -1029,7 +1029,7 @@
       "name": "Locarno Run",
       "startTimestamp": 1788947551,
       "endTimestamp": 1788947923,
-      "distanceKm": 1,
+      "distanceKm": 1.0,
       "paceSecPerKm": 372,
       "avgHr": 148,
       "calories": 75
@@ -1099,17 +1099,6 @@
       "paceSecPerKm": 367,
       "avgHr": 152,
       "calories": 397
-    },
-    {
-      "labelId": "480073389187301977",
-      "sportType": 100,
-      "name": "Strides",
-      "startTimestamp": 1788410387,
-      "endTimestamp": 1788414733,
-      "distanceKm": 12.04,
-      "paceSecPerKm": 348,
-      "avgHr": 150,
-      "calories": 900
     }
   ]
 }
